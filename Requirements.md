@@ -1,6 +1,80 @@
-1. US 01.01.01
-As an owner, I want to add a thing in my things, each denoted with a clear, suitable description.
+###  **_Things_**
+US 01.01.01  
+As an owner, I want to add a thing in my things, each denoted with a clear, suitable description.  
 
-* Use Case Name: AddThingtoThings
-* Participating Actors: Owner
+* **Use Case Name:** AddThingtoThings
+* **Participating Actors:** Owner
+* **Goal:** Add a new thing to the list of previously existing things. Shows a description of the thing. 
+* **Trigger:** Owner presses the "+" button option from the things screen.
+* **Precondition:** Owner knows the name and description of thing. 
+* **Postcondition:** On success, thing is shown in list of things, along with it's description.
+* **Basic Flow:**
+ 1. Owner chooses "+" button.
+ 2. System takes owner to a new screen, prompting for new thing title and description. 
+ 3. Owner enters title and description.
+ 4. System checks to see if all input fields are filled. 
+ 5. Owner then chooses to submit new thing.
+ 6. System saves thing object to the list of existing objects owned by this owner. 
+ 7. System returns to screen containing list of things, with new thing shown. 
 
+***
+
+US 01.02.01  
+As an owner, I want to view a list of all my things, and their descriptions and statuses.
+* **Use Case Name:** ViewThings
+* **Participating Actors:** Owner
+* **Goal:** Owner sees a list of their owned things, along with their description and bidding status. 
+* **Trigger:** Owner presses "Things" button from the home screen.
+* **Precondition:** None, even if there aren't any owned things, the following screen will be shown.  
+* **Postcondition:** On success, a screen displaying all the owners things, along with their description and status are shown.
+* **Basic Flow:**
+ 1. Owner chooses "Things" button from home screen.
+ 2. System takes owner to a new screen, displaying list of things owned by the owner.  
+
+***
+
+US 01.03.01   
+As an owner, I want to view one of my things, its description and status.
+* **Use Case Name:** ViewOneThing
+* **Participating Actors:** Owner
+* **Goal:** Owner sees a specific "thing", along with its description and status. 
+* **Trigger:** Owner presses on the specific "thing" from the list of owned "things".
+* **Precondition:** The owner knows the name of the "thing" they would like to see.   
+* **Postcondition:** On success, a screen displays the thing along with it's description and status.
+* **Basic Flow:**
+ 1. From the "Things" view, the user clicks on a specific "thing" item in the list. 
+ 2. System takes owner to a new screen displaying the thing along with it's description and status.
+
+***
+
+US 01.04.01   
+As an owner, I want to edit a thing in my things.
+* **Use Case Name:** EditOneThing
+* **Participating Actors:** Owner
+* **Goal:** Owner edits an existing "thing".
+* **Trigger:** Owner presses on the "Edit" button.
+* **Precondition:** The owner was in the screen associated with ViewOneThing and knows which fields to edit. The "thing" must exist already. 
+* **Postcondition:** On success, the edited information is shown accurately in the list of things.
+* **Basic Flow:**
+ 1. From the view of ViewThing, the user clicks on a the "Edit" button.
+ 2. System takes owner to a new screen displaying the "thing" along with it's description and status in editable fields.
+ 3. The owner makes the changes and chooses "Done" when satisfied with the changes.
+ 4. System returns to the ViewThing view, with proper changed information. 
+
+***
+
+US 01.05.01   
+As an owner, I want to delete a thing in my things.
+* **Use Case Name:** DeleteOneThing
+* **Participating Actors:** Owner
+* **Goal:** Owner deletes an existing "thing".
+* **Trigger:** Owner presses on the "Delete" button.
+* **Precondition:** The owner was in the screen associated with ViewOneThing and knows which "thing" to delete. The "thing" must exist already. 
+* **Postcondition:** On success, the "thing" no longer exists anywhere.
+* **Basic Flow:**
+ 1. From the view of ViewThing, the user clicks on a the "Delete" button.
+ 2. System prompts user to confirm that they would like to delete the "thing".
+ 3. The owner choose's "confirm".
+ 4. System returns to the ThingListView, and the deleted "thing" will no longer be in the list. 
+
+***
