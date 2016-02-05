@@ -98,7 +98,7 @@ As an owner or borrower, I want a thing to have a status of one of: available, b
 ***
 ###  **_User Profile_**
 
-US 03.01.01 \n
+US 03.01.01
 As a user, I want a profile with a unique username and my contact information.
 * **Use Case Name:** CreateProfile
 * **Participating Actors:** A user
