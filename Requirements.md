@@ -2,7 +2,7 @@
 US 01.01.01  
 As an owner, I want to add a thing in my things, each denoted with a clear, suitable description.  
 
-* **Use Case Name:** AddThingtoThings
+* **Use Case Name:** AddThingToThings
 * **Participating Actors:** Owner
 * **Goal:** Add a new thing to the list of previously existing things. Shows a description of the thing. 
 * **Trigger:** Owner presses the "+" button option from the things screen.
@@ -72,9 +72,25 @@ As an owner, I want to delete a thing in my things.
 * **Precondition:** The owner was in the screen associated with ViewOneThing and knows which "thing" to delete. The "thing" must exist already. 
 * **Postcondition:** On success, the "thing" no longer exists anywhere.
 * **Basic Flow:**
- 1. From the view of ViewThing, the user clicks on a the "Delete" button.
+ 1. From the view of ViewThing, the user clicks on the "Delete" button.
  2. System prompts user to confirm that they would like to delete the "thing".
  3. The owner choose's "confirm".
  4. System returns to the ThingListView, and the deleted "thing" will no longer be in the list. 
 
 ***
+###  **_Status_**
+
+US 02.01.01  
+As an owner or borrower, I want a thing to have a status of one of: available, bidded, or borrowed.
+* **Use Case Name:** ViewStatusOfThing
+* **Participating Actors:** Owner, Borrower
+* **Goal:** Show the Owner/borrower the status of the object.
+* **Trigger:** When an Owner puts the thing up for bidding or when a Borrower bids on a thing or when a Borrower successfully borrows a thing.
+* **Precondition:** When the status has to switch to borrowed/bidding, the thing has to have been created already.
+* **Postcondition:** The status is being displayed.
+* **Basic Flow:**
+ 1. Owner/Borrower is viewing the view ViewThings.
+ 2. All the things in the view are showing the status.
+ 3. The Borrower clicks the thing they want to bid on. A new window pops up with the information of the thing.
+ 4. When the Borrower clicks the "Bid on thing" button, the status changes to "Bidding"
+ 5. When the bidding ends, the status changes to "Borrowed".
