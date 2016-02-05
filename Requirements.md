@@ -103,7 +103,7 @@ As a user, I want a profile with a unique username and my contact information.
 * **Use Case Name:** CreateProfile
 * **Participating Actors:** A user
 * **Goal:** Creates a unique username with the contact information.
-* **Trigger:** User clicks "Create Profile" button.
+* **Trigger:** User clicks "Register" button.
 * **Precondition:** User does not already have a profile.
 * **Postcondition:** User gets a new profile with a unique username with the users contact infomation
 * **Basic Flow:**
@@ -113,3 +113,37 @@ As a user, I want a profile with a unique username and my contact information.
  4. We check if that username has been taken. If it has we inform the user to use a different username.
  5. When they have selected a unique username we add them to a list of users.
  6. Back to main menu.
+
+***
+
+US 03.02.01
+As a user, I want to edit the contact information in my profile.
+* **Use Case Name:** EditProfile
+* **Participating Actors:** A user
+* **Goal:** Edits the contact information.
+* **Trigger:** User clicks "Edit Profile" button.
+* **Precondition:** User already has a profile.
+* **Postcondition:** User's contact infomation updated.
+* **Basic Flow:**
+ 1. User clicks "Sign In/Register"
+ 2. Then signs in with their information.
+ 3. User than clicks "My Profile" button.
+ 4. User clicks "Edit Profile"
+ 5. Edits the information that needs to be eddited.
+ 6. Clicks "confirm"
+ 7. Information gets updates and brings you back into the main menu.
+
+***
+
+US 03.03.01
+As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
+* **Use Case Name:** ShowContactInformation
+* **Participating Actors:** A user
+* **Goal:** When presented with a username for a thing. Show contact information
+* **Trigger:** Click on the username presented.
+* **Precondition:** A username is presented to the user.
+* **Postcondition:** You see all the information of the user.
+* **Basic Flow:**
+ 1. A username is presented to you.
+ 2. When you click on the username another window pops up with the other users contact information.
+ 3. When they click the "Done" button or go back then they will be brought back to the page where they clicked the username.
