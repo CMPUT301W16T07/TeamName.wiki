@@ -94,3 +94,22 @@ As an owner or borrower, I want a thing to have a status of one of: available, b
  3. The Borrower clicks the thing they want to bid on. A new window pops up with the information of the thing.
  4. When the Borrower clicks the "Bid on thing" button, the status changes to "Bidding"
  5. When the bidding ends, the status changes to "Borrowed".
+
+***
+###  **_User Profile_**
+
+US 03.01.01
+As a user, I want a profile with a unique username and my contact information.
+* **Use Case Name:** CreateProfile
+* **Participating Actors:** A user
+* **Goal:** Creates a unique username with the contact information.
+* **Trigger:** User clicks "Create Profile" button.
+* **Precondition:** User does not already have a profile.
+* **Postcondition:** User gets a new profile with a unique username with the users contact infomation
+* **Basic Flow:**
+ 1. User clicks "Sign In/Register"
+ 2. Then clicks "Register"
+ 3. User enters username and contact information.
+ 4. We check if that username has been taken. If it has we inform the user to use a different username.
+ 5. When they have selected a unique username we add them to a list of users.
+ 6. Back to main menu.
