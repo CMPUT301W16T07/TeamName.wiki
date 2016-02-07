@@ -147,3 +147,4 @@ As a user, I want to, when a username is presented for a thing, retrieve and sho
  1. A username is presented to you.
  2. When you click on the username another window pops up with the other users contact information.
  3. When they click the "Done" button or go back then they will be brought back to the page where they clicked the username.
+
