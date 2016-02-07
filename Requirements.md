@@ -186,7 +186,7 @@ As a borrower, I want search results to show each thing not currently borrowed w
 
 ***
 
-**_Borrowing_**
+###  **_Borrowing_**
 
 US 06.01.01
 
@@ -204,7 +204,7 @@ As a borrower, I want to view a list of things I am borrowing, each thing with i
  3. System gets the owner name and description for all the things.
  4. System displays a list of all things currently being borrowed along with the owner username and description.
  
- ***
+***
  
 US 06.02.01
 
