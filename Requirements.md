@@ -149,9 +149,11 @@ As a user, I want to, when a username is presented for a thing, retrieve and sho
  3. When they click the "Done" button or go back then they will be brought back to the page where they clicked the username.
 
 ***
+
 ###  **_Searching_**
  
 US 04.01.01
+
 As a borrower, I want to specify a set of keywords, and search for all things not currently borrowed whose description contains all keywords.
 * **Use Case Name:** SearchNotBorrowedThings
 * **Participating Actors:** A Borrower
@@ -169,6 +171,7 @@ As a borrower, I want to specify a set of keywords, and search for all things no
 ***
  
 US 04.02.01
+
 As a borrower, I want search results to show each thing not currently borrowed with its description, owner username, and status. 
 * **Use Case Name:** ViewSearchResults
 * **Participating Actors:** A Borrower.
@@ -180,3 +183,42 @@ As a borrower, I want search results to show each thing not currently borrowed w
  1. List of matching things is returned.
  2. System gets status, owner username and description for each thing in list.
  3. System displays information.
+
+***
+
+**_Borrowing_**
+
+US 06.01.01
+
+As a borrower, I want to view a list of things I am borrowing, each thing with its description and owner username.
+
+* **Use Case Name:** ViewBorrowing
+* **Participating Actors:** A Borrower.
+* **Goal:** Display a scroll-able list that shows owner username and description.
+* **Trigger:** User clicks the Borrowing Button
+* **Precondition:** User must be signed in
+* **Postcondition:** List of things with description and owner username displayed.
+* **Basic Flow:**
+ 1. Borrower clicks the Borrowing button.
+ 2. System gathers a list of all things being borrowed by the User.
+ 3. System gets the owner name and description for all the things.
+ 4. System displays a list of all things currently being borrowed along with the owner username and description.
+ 
+ ***
+ 
+US 06.02.01
+
+As an owner, I want to view a list of my things being borrowed, each thing with its description and borrower username
+
+* **Use Case Name:** ViewMyThingsBorrowed
+* **Participating Actors:** An Owner
+* **Goal:** Display a scroll-able list that shows borrower username and description.
+* **Trigger:** User clicks the Being Borrowed Button
+* **Precondition:** User must be signed in
+* **Postcondition:** List of things with description and borrower username displayed.
+* **Basic Flow:**
+ 1. Owner clicks the Being Borrowed button.
+ 2. System gathers a list of all things being borrowed by others.
+ 3. System gets the borrower name and description for all the things.
+ 4. System displays a list of all things currently being borrowed along with the borrower username and description.
+ 
