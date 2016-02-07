@@ -148,3 +148,35 @@ As a user, I want to, when a username is presented for a thing, retrieve and sho
  2. When you click on the username another window pops up with the other users contact information.
  3. When they click the "Done" button or go back then they will be brought back to the page where they clicked the username.
 
+***
+###  **_Searching_**
+ 
+US 04.01.01
+As a borrower, I want to specify a set of keywords, and search for all things not currently borrowed whose description contains all keywords.
+* **Use Case Name:** SearchNotBorrowedThings
+* **Participating Actors:** A Borrower
+* **Goal:** Get a list of all things containing keywords that are not currently borrowed.
+* **Trigger:** User clicks the Search Button.
+* **Precondition:** The user must know the keywords that will be searched for.
+* **Postcondition:** On success a list, of all things that have matching keywords in the description will be created.
+* **Basic Flow:**
+ 1. User clicks the Search button.
+ 2. System brings up field to enter text.
+ 3. User enters the keywords to be searched.
+ 4. System searches through all not currently borrowed things.
+ 5. System creates a list of not currently borrowed things with words in description that match keywords.
+
+***
+ 
+US 04.02.01
+As a borrower, I want search results to show each thing not currently borrowed with its description, owner username, and status. 
+* **Use Case Name:** ViewSearchResults
+* **Participating Actors:** A Borrower.
+* **Goal:** Display a scroll-able list of search results that shows owner username, description and status.
+* **Trigger:** User searches keywords.
+* **Precondition:** Things with matching keywords must exist.
+* **Postcondition:** List of things with description, status, owner username displayed.
+* **Basic Flow:**
+ 1. List of matching things is returned.
+ 2. System gets status, owner username and description for each thing in list.
+ 3. System displays information.
