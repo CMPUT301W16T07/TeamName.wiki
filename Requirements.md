@@ -207,6 +207,22 @@ As a borrower, I want to bid for an available thing, with a monetary rate (in do
 
 ***
 
+US 05.02.01
+
+As a borrower, I want to view a list of things I have bidded on that are pending, each thing with its description, owner username, and my bid.
+
+* **Use Case Name:** ViewPendingBids
+* **Participating Actors:** A Borrower
+* **Goal:** Borrower sees a list of things they've bid on that are pending, along with information about each thing (owner and description) and the bid amount (in dollars per hour).
+* **Trigger:** User clicks the "Pending Bids" button from the home screen.
+* **Precondition:** None. The screen will be shown even if the user has no pending bids.
+* **Postcondition:** On success, the list of pending bids will be shown.
+* **Basic Flow:**
+ 1. User clicks on the "Pending Bids" button on the home screen.
+ 2. System takes user to a new screen showing their list of pending bids.
+
+***
+
 ###  **_Borrowing_**
 
 US 06.01.01
