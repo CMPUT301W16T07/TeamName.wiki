@@ -186,6 +186,27 @@ As a borrower, I want search results to show each thing not currently borrowed w
 
 ***
 
+###  **_Bidding_**
+ 
+US 05.01.01
+
+As a borrower, I want to bid for an available thing, with a monetary rate (in dollars per hour).
+
+* **Use Case Name:** BidForThing
+* **Participating Actors:** A Borrower
+* **Goal:** Enter a bid in dollars per hour on a specific, available thing. Have this bid be pending.
+* **Trigger:** User clicks the specific thing from a list of search results.
+* **Precondition:** The user must know the thing they wish to bid for. It must be listed in search results and available for bidding.
+* **Postcondition:** On success, the search results will be shown with updated descriptions and statuses.
+* **Basic Flow:**
+ 1. From the view of ViewSearchResults, the user clicks on the "Bid" button.
+ 2. System brings up field to enter bid amount in dollars per hour.
+ 3. User enters their bid amount.
+ 4. User presses the "Submit Bid" button.
+ 5. System returns to ViewSearchResults view, with an updated "pending" status for the item that was just bid on.
+
+***
+
 ###  **_Borrowing_**
 
 US 06.01.01
