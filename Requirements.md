@@ -281,13 +281,32 @@ As an owner, I want to accept a bid on one of my things, setting its status to b
 * **Goal:** Owner accepts a bid placed on one of their things, which sets its status to borrowed and automatically declines any other pending bids on that thing. The status of the bid that was accepted is set to accepted.
 * **Trigger:** Owner clicks on the "Accept Bid" button from their list of bids on some thing.
 * **Precondition:** The owner knows the bid they want to accept, and this bid must be in the list of bids for some thing.
-* **Postcondition:** On success, the thing has a status of borrowed.
+* **Postcondition:** On success, the thing has a status of borrowed, the accepted bid has a status of accepted, and all other bids on this thing have a status of declined.
 * **Basic Flow:**
  1. From the ViewOneThingWithBids view, the user clicks "Accept Bid" on a specific bid.
  2. System prompts user to confirm that they would like to accept the bid.
  3. The owner chooses "Confirm."
  4. System sets thing's status to borrowed, and sets the status of all other bids on that thing to declined.
  5. System returns user to updated ViewThingsWithBids view.
+
+***
+
+US 05.07.01
+
+As an owner, I want to decline a bid on one of my things.
+
+* **Use Case Name:** DeclineBidOnThing
+* **Participating Actors:** An Owner
+* **Goal:** Owner declines a specific bid placed on one of their things, which sets its status to declined.
+* **Trigger:** Owner clicks on the "Decline Bid" button from their list of bids on some thing.
+* **Precondition:** The owner knows the bid they want to decline, and this bid must be in the list of bids for some thing.
+* **Postcondition:** On success, the bid has a status of declined.
+* **Basic Flow:**
+ 1. From the ViewOneThingWithBids view, the user clicks "Decline Bid" on a specific bid.
+ 2. System prompts user to confirm that they would like to decline the bid.
+ 3. The owner chooses "Confirm."
+ 4. System sets the status of the bid to declined.
+ 5. System returns user to updated ViewOneThingWithBids view. If there are no longer any bids on this thing, the system returns user to updated ViewThingsWithBids view instead.
 
 ***
 
