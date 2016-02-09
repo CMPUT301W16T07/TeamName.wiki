@@ -203,7 +203,8 @@ As a borrower, I want to bid for an available thing, with a monetary rate (in do
  2. System brings up field to enter bid amount in dollars per hour.
  3. User enters their bid amount.
  4. User presses the "Submit Bid" button.
- 5. System returns to ViewSearchResults view, with an updated "pending" status for the item that was just bid on.
+ 5. System returns to ViewSearchResults view, with an updated "pending" status for the thing that was just bid on.
+ 6. System sends push notification to owner of thing notifying them of new bid (see US 05.03.01).
 
 ***
 
@@ -220,6 +221,22 @@ As a borrower, I want to view a list of things I have bidded on that are pending
 * **Basic Flow:**
  1. User clicks on the "Pending Bids" button on the home screen.
  2. System takes user to a new screen showing their list of pending bids.
+
+***
+
+US 05.03.01
+
+As an owner, I want to be notified of a bid.
+
+* **Use Case Name:** ReceiveBidNotification
+* **Participating Actors:** An Owner
+* **Goal:** Owner receives a push notification that one of their items has received a new bid.
+* **Trigger:** Some user bids on an available thing that is owned by owner.
+* **Precondition:** The owner must have at least one available thing that other users can bid on.
+* **Postcondition:** On success, the user's list of things with bids will be updated the next time they view it.
+* **Basic Flow:**
+ 1. Some borrower places a bid on an available item owned by owner (see US 05.01.01).
+ 2. System sends push notification to owner informing them of new bid.
 
 ***
 
