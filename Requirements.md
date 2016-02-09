@@ -256,6 +256,22 @@ As an owner, I want to view a list of my things with bids.
 
 ***
 
+US 05.05.01
+
+As an owner, I want to view the bids on one of my things.
+
+* **Use Case Name:** ViewOneThingWithBids
+* **Participating Actors:** An Owner
+* **Goal:** Owner sees a list of pending bids on one of their things with bids.
+* **Trigger:** Owner clicks on the specific thing from their list of things with bids.
+* **Precondition:** The owner knows the thing they want to view bids for, and this thing must be in their list of things with bids.
+* **Postcondition:** On success, the screen displays a list of bids placed on the thing.
+* **Basic Flow:**
+ 1. From the ViewThingsWithBids view, the user clicks on a specific thing.
+ 2. System takes user to a new screen showing all the bids placed on that thing.
+
+***
+
 ###  **_Borrowing_**
 
 US 06.01.01
