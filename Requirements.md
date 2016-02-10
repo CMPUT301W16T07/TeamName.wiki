@@ -352,12 +352,28 @@ As an owner, I want to set a borrowed thing to be available when it is returned.
   
 * **Use Case Name:** SetReturnedToBorrow
 * **Participating Actors:** An Owner
-* **Goal:** When an object is 
-* **Trigger:** User clicks the Being Borrowed Button
-* **Precondition:** User must be signed in
-* **Postcondition:** List of things with description and borrower username displayed.
+* **Goal:** When an object is returned gives option to set it to available status
+* **Trigger:** A thing is set to returned status
+* **Precondition:** User must be signed in and object must be in borrowed status
+* **Postcondition:** status is set to available
 * **Basic Flow:**
- 1. Owner clicks the Being Borrowed button.
- 2. System gathers a list of all things being borrowed by others.
- 3. System gets the borrower name and description for all the things.
- 4. System displays a list of all things currently being borrowed along with the borrower username and description.   
+ 1. Owner clicks borrowed item
+ 2. System prompts user to set status as available or remove thing from user profile
+ 3. System sets status of item to available
+ 4. System returns to list of user things 
+   
+US 08.01.01   
+As an owner, I want to define new things while offline, and push the additions once I get connectivity.   
+   
+* **Use Case Name:** OfflineDefinitions
+* **Participating Actors:** An Owner
+* **Goal:** to edit objects while off line and then upload to changes when back on line
+* **Trigger:** User selects edit object
+* **Precondition:** User must be not connected to on-line services
+* **Postcondition:** new edited thing is uploaded to listings
+* **Basic Flow:**
+ 1. Owner clicks owned item   
+ 2. System prompts user to edit thing
+ 3. User edits the thing and saves edit
+ 4. System stores edit until connectivity is restored   
+ 5. System pushes edit to on-line listing when connected  
