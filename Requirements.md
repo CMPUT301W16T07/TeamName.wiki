@@ -98,7 +98,7 @@ As an owner or borrower, I want a thing to have a status of one of: available, b
 ***
 ###  **_User Profile_**
 
-US 03.01.01
+US 03.01.01   
 As a user, I want a profile with a unique username and my contact information.   
 * **Use Case Name:** CreateProfile
 * **Participating Actors:** A user
@@ -116,7 +116,7 @@ As a user, I want a profile with a unique username and my contact information.
 
 ***
 
-US 03.02.01
+US 03.02.01   
 As a user, I want to edit the contact information in my profile.   
 * **Use Case Name:** EditProfile
 * **Participating Actors:** A user
@@ -135,7 +135,7 @@ As a user, I want to edit the contact information in my profile.
 
 ***
 
-US 03.03.01
+US 03.03.01   
 As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.   
 * **Use Case Name:** ShowContactInformation
 * **Participating Actors:** A user
