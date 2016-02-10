@@ -1,7 +1,7 @@
 **Project part 2 due Fri, Feb 12, 2016**   
 To Do:   
-   1.Tests for user cases
-   2.UI storyboard
+   1.Tests for user cases   
+   2.UI storyboard   
    3. Glossary   
 **Project part 3 due Monday, 22 February 2016, 4:00 PM**   
 To Do:   
