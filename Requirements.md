@@ -14,10 +14,11 @@ As an owner, I want to add a thing in my things, each denoted with a clear, suit
  3 - Owner enters title and description.  
  4 - System checks to see if all input fields are filled.   
  5 - Owner then chooses to submit new session.  
- 6 - System saves session object to the list of existing sessions held by this owner.    
+ 6 - System saves session object to the list of existing sessions held by this owner and uploads to database.    
  7 - System returns to screen containing list of sessions, with new session shown.   
 * **Exceptions:**  
- 4 - If input fields are not completely filled in then return to step 2 and don't allow user to save.  
+ 4 - If input fields are not completely filled in then return to step 2 and don't allow user to save.   
+ 6 - If application cannot connect to server then a local copy is saved and it will upload when app connects next.
  
 ***
 
@@ -62,10 +63,12 @@ As an owner, I want to edit a session in my list of sessions.
 * **Basic Flow:**     
  1 - From the view of ViewSessions, the user clicks on a the "Edit" button.   
  2 - System takes owner to a new screen displaying the session along with it's description and status in editable fields.    
- 3 - The owner makes the changes and chooses "Done" when satisfied with the changes.    
- 4 - System returns to the ViewSession view, with proper changed information.     
+ 3 - The owner makes the changes and chooses "Done" when satisfied with the changes.
+ 4 - System saves the edited session and uploads the change to database.     
+ 5 - System returns to the ViewSession view, with proper changed information.     
 * **Exceptions:**     
  3 - If input fields are not completely filled in then return to step 2 and don't allow user to save.
+ 4 - If app cannot connect to server then the session is saved locally and will upload when app connects next.
  
 ***
 
@@ -78,14 +81,17 @@ As an owner, I want to delete a session in my sessions.
 * **Precondition:** The owner was in the screen associated with ViewOneSession and knows which session to delete. The session must exist already. 
 * **Postcondition:** On success, the session no longer exists anywhere.
 * **Basic Flow:**   
- 1 - From the view of ViewThing, the user clicks on the "Delete" button.   
+ 1 - From the view of ViewOneSession, the user clicks on the "Delete" button.   
  2 - System prompts user to confirm that they would like to delete the session.   
  3 - The owner choose's "confirm".   
- 4 - System returns to the SessionListView, and the deleted session will no longer be in the list.    
+ 4 - System removes the session from file, and removes session from database. 
+ 5 - System returns to the SessionListView, and the deleted session will no longer be in the list.    
 * **Exceptions:**     
  3 - If user clicks "Cancel" then prompt closes and returns to the ViewOneSession view.   
+ 4 - If app cannot connect to server then the file with deleted session is saved locally and will upload changes when the app connects next.
 
 ***
+
 ###  **_Status_**
 
 US 02.01.01  
