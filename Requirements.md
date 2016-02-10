@@ -2,80 +2,88 @@
 US 01.01.01  
 As an owner, I want to add a thing in my things, each denoted with a clear, suitable description.  
 
-* **Use Case Name:** AddThingToThings
+* **Use Case Name:** AddSession
 * **Participating Actors:** Owner
-* **Goal:** Add a new thing to the list of previously existing things. Shows a description of the thing. 
+* **Goal:** Add a new session to the list of previously existing sessions. Shows a description of the session. 
 * **Trigger:** Owner presses the "Add" button option from the things screen.
-* **Precondition:** Owner knows the name and description of thing. 
-* **Postcondition:** On success, thing is shown in list of things, along with it's description.
-* **Basic Flow:**
- 1. Owner chooses "Add" button.
- 2. System takes owner to a new screen, prompting for new thing title and description. 
- 3. Owner enters title and description.
- 4. System checks to see if all input fields are filled. 
- 5. Owner then chooses to submit new thing.
- 6. System saves thing object to the list of existing objects owned by this owner. 
- 7. System returns to screen containing list of things, with new thing shown. 
-
+* **Precondition:** Owner knows the name and description of session. 
+* **Postcondition:** On success, session is shown in list of sessions, along with it's description.
+* **Basic Flow:**  
+ 1 - Owner chooses "Add" button.  
+ 2 - System takes owner to a new screen, prompting for new session title and description.   
+ 3 - Owner enters title and description.  
+ 4 - System checks to see if all input fields are filled.   
+ 5 - Owner then chooses to submit new session.  
+ 6 - System saves session object to the list of existing sessions held by this owner.    
+ 7 - System returns to screen containing list of sessions, with new session shown.   
+* **Exceptions:**  
+ 4 - If input fields are not completely filled in then return to step 2 and don't allow user to save.  
+ 
 ***
 
 US 01.02.01  
-As an owner, I want to view a list of all my things, and their descriptions and statuses.
-* **Use Case Name:** ViewThings
+As an owner, I want to view a list of all my sessions, and their descriptions and statuses.
+* **Use Case Name:** ViewSessions
 * **Participating Actors:** Owner
-* **Goal:** Owner sees a list of their owned things, along with their description and bidding status. 
-* **Trigger:** Owner presses "Things" button from the home screen.
-* **Precondition:** None, even if there aren't any owned things, the following screen will be shown.  
-* **Postcondition:** On success, a screen displaying all the owners things, along with their description and status are shown.
-* **Basic Flow:**
- 1. Owner chooses "Things" button from home screen.
- 2. System takes owner to a new screen, displaying list of things owned by the owner.  
+* **Goal:** Owner sees a list of their posted sessions, along with their description and bidding status. 
+* **Trigger:** Owner presses "Sessions" button from the home screen.
+* **Precondition:** None, even if there aren't any owned sessions, the following screen will be shown.  
+* **Postcondition:** On success, a screen displaying all the owners sessions, along with their description and status are shown.
+* **Basic Flow:**   
+ 1 - Owner chooses "Sessions" button from home screen.   
+ 2 - System takes owner to a new screen, displaying list of sessions owned by the owner.   
+* **Exceptions:**  
+ 2 - If there aren't any sessions to show, the list will be empty. 
 
 ***
 
 US 01.03.01   
-As an owner, I want to view one of my things, its description and status.
-* **Use Case Name:** ViewOneThing
+As an owner, I want to view one of my sessions, its description and status.
+* **Use Case Name:** ViewOneSession
 * **Participating Actors:** Owner
-* **Goal:** Owner sees a specific "thing", along with its description and status. 
-* **Trigger:** Owner presses on the specific "thing" from the list of owned "things".
-* **Precondition:** The owner knows the name of the "thing" they would like to see.   
-* **Postcondition:** On success, a screen displays the thing along with it's description and status.
-* **Basic Flow:**
- 1. From the "Things" view, the user clicks on a specific "thing" item in the list. 
- 2. System takes owner to a new screen displaying the thing along with it's description and status.
+* **Goal:** Owner sees a specific tutor session post, along with its description and status. 
+* **Trigger:** Owner presses on the specific session from the list of all sessions.
+* **Precondition:** The owner knows the name of the session they would like to see.   
+* **Postcondition:** On success, a screen displays the session along with it's description and status.
+* **Basic Flow:**   
+ 1 - From the Sessions view, the user clicks on a specific session item in the list.    
+ 2 - System takes owner to a new screen displaying the session post along with it's description and status.   
 
 ***
 
 US 01.04.01   
-As an owner, I want to edit a thing in my things.
-* **Use Case Name:** EditOneThing
+As an owner, I want to edit a session in my list of sessions.
+* **Use Case Name:** EditOneSession
 * **Participating Actors:** Owner
-* **Goal:** Owner edits an existing "thing".
+* **Goal:** Owner edits an existing session.
 * **Trigger:** Owner presses on the "Edit" button.
-* **Precondition:** The owner was in the screen associated with ViewOneThing and knows which fields to edit. The "thing" must exist already. 
-* **Postcondition:** On success, the edited information is shown accurately in the list of things.
-* **Basic Flow:**
- 1. From the view of ViewThing, the user clicks on a the "Edit" button.
- 2. System takes owner to a new screen displaying the "thing" along with it's description and status in editable fields.
- 3. The owner makes the changes and chooses "Done" when satisfied with the changes.
- 4. System returns to the ViewThing view, with proper changed information. 
-
+* **Precondition:** The owner was in the screen associated with ViewOneSession and knows which fields to edit. The session must exist already. 
+* **Postcondition:** On success, the edited information is shown accurately in the list of sessions.
+* **Basic Flow:**     
+ 1 - From the view of ViewSessions, the user clicks on a the "Edit" button.   
+ 2 - System takes owner to a new screen displaying the session along with it's description and status in editable fields.    
+ 3 - The owner makes the changes and chooses "Done" when satisfied with the changes.    
+ 4 - System returns to the ViewSession view, with proper changed information.     
+* **Exceptions:**     
+ 3 - If input fields are not completely filled in then return to step 2 and don't allow user to save.
+ 
 ***
 
 US 01.05.01   
-As an owner, I want to delete a thing in my things.   
-* **Use Case Name:** DeleteOneThing
+As an owner, I want to delete a session in my sessions.   
+* **Use Case Name:** DeleteOneSession
 * **Participating Actors:** Owner
-* **Goal:** Owner deletes an existing "thing".
+* **Goal:** Owner deletes an existing session.
 * **Trigger:** Owner presses on the "Delete" button.
-* **Precondition:** The owner was in the screen associated with ViewOneThing and knows which "thing" to delete. The "thing" must exist already. 
-* **Postcondition:** On success, the "thing" no longer exists anywhere.
-* **Basic Flow:**
- 1. From the view of ViewThing, the user clicks on the "Delete" button.
- 2. System prompts user to confirm that they would like to delete the "thing".
- 3. The owner choose's "confirm".
- 4. System returns to the ThingListView, and the deleted "thing" will no longer be in the list. 
+* **Precondition:** The owner was in the screen associated with ViewOneSession and knows which session to delete. The session must exist already. 
+* **Postcondition:** On success, the session no longer exists anywhere.
+* **Basic Flow:**   
+ 1 - From the view of ViewThing, the user clicks on the "Delete" button.   
+ 2 - System prompts user to confirm that they would like to delete the session.   
+ 3 - The owner choose's "confirm".   
+ 4 - System returns to the SessionListView, and the deleted session will no longer be in the list.    
+* **Exceptions:**     
+ 3 - If user clicks "Cancel" then prompt closes and returns to the ViewOneSession view.   
 
 ***
 ###  **_Status_**
