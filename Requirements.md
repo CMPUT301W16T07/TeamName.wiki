@@ -64,7 +64,7 @@ As an owner, I want to edit a thing in my things.
 ***
 
 US 01.05.01   
-As an owner, I want to delete a thing in my things.
+As an owner, I want to delete a thing in my things.   
 * **Use Case Name:** DeleteOneThing
 * **Participating Actors:** Owner
 * **Goal:** Owner deletes an existing "thing".
@@ -81,7 +81,7 @@ As an owner, I want to delete a thing in my things.
 ###  **_Status_**
 
 US 02.01.01  
-As an owner or borrower, I want a thing to have a status of one of: available, bidded, or borrowed.
+As an owner or borrower, I want a thing to have a status of one of: available, bidded, or borrowed.   
 * **Use Case Name:** ViewStatusOfThing
 * **Participating Actors:** Owner, Borrower
 * **Goal:** Show the Owner/borrower the status of the object.
@@ -99,7 +99,7 @@ As an owner or borrower, I want a thing to have a status of one of: available, b
 ###  **_User Profile_**
 
 US 03.01.01
-As a user, I want a profile with a unique username and my contact information.
+As a user, I want a profile with a unique username and my contact information.   
 * **Use Case Name:** CreateProfile
 * **Participating Actors:** A user
 * **Goal:** Creates a unique username with the contact information.
@@ -117,7 +117,7 @@ As a user, I want a profile with a unique username and my contact information.
 ***
 
 US 03.02.01
-As a user, I want to edit the contact information in my profile.
+As a user, I want to edit the contact information in my profile.   
 * **Use Case Name:** EditProfile
 * **Participating Actors:** A user
 * **Goal:** Edits the contact information.
@@ -136,7 +136,7 @@ As a user, I want to edit the contact information in my profile.
 ***
 
 US 03.03.01
-As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
+As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.   
 * **Use Case Name:** ShowContactInformation
 * **Participating Actors:** A user
 * **Goal:** When presented with a username for a thing. Show contact information
