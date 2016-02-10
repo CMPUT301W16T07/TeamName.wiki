@@ -1,5 +1,5 @@
 # Special Terminology
 
-+**user**: user definition.
++ **user**: user definition.
 
 # Informational References
