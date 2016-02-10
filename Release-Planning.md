@@ -2,11 +2,11 @@
 To Do:   
    1.Tests for user cases
    2.UI storyboard
-   3. Glossary
+   3. Glossary   
 **Project part 3 due Monday, 22 February 2016, 4:00 PM**   
 To Do:   
    1. Address T.A. Feed back
-   2. Object Orientated design
+   2. Object Orientated design   
 **Project part 4 due Monday, 14 March 2016, 4:00 PM**   
 To Do:    
    1. Address feedback
@@ -22,7 +22,7 @@ To Do:
    4. update OOD document
    5.Test cases
    6. release plan
-   7. reuse statement
+   7. reuse statement   
 **Project part 5 due Monday, 4 April 2016, 4:00 PM**    
    1. Address feedback
    2. Finish a prototype
