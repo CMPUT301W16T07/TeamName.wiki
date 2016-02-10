@@ -2,7 +2,7 @@
 To Do:   
    1.Tests for user cases   
    2.UI storyboard   
-   3. Glossary   
+   3.Glossary   
 **Project part 3 due Monday, 22 February 2016, 4:00 PM**   
 To Do:   
    1. Address T.A. Feed back
