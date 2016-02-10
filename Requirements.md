@@ -359,7 +359,10 @@ As an owner, I want to view a list of my things being borrowed, each thing with 
  2. System gathers a list of all things being borrowed by others.
  3. System gets the borrower name and description for all the things.
  4. System displays a list of all things currently being borrowed along with the borrower username and description.   
+
+***   
    
+###  **_Returning_**
 US 07.01.01   
    
 As an owner, I want to set a borrowed thing to be available when it is returned.    
@@ -375,7 +378,10 @@ As an owner, I want to set a borrowed thing to be available when it is returned.
  2. System prompts user to set status as available or remove thing from user profile
  3. System sets status of item to available
  4. System returns to list of user things 
+      
+***   
    
+###  **_Offline_**
 US 08.01.01   
 As an owner, I want to define new things while offline, and push the additions once I get connectivity.   
    
