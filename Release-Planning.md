@@ -32,7 +32,7 @@ To Do:
       * US.03.03.01 case by March 21
       * Searching done by March 30
       * Notifications Done by March 30
-      * off-line behavior Done by April 14
+      * off-line behavior Done by April 4
    3. Document prototype
    4. update OOD document
    5.Test cases
