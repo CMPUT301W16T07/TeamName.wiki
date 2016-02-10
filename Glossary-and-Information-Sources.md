@@ -1,6 +1,6 @@
 # Special Terminology
 
-**user**: user definition.
-**thing**: thing definition.
+**user**: user definition.  
+**thing**: thing definition.  
 
 # Informational References
