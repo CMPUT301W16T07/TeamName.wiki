@@ -5,11 +5,11 @@ As an owner, I want to add a thing in my things, each denoted with a clear, suit
 * **Use Case Name:** AddThingToThings
 * **Participating Actors:** Owner
 * **Goal:** Add a new thing to the list of previously existing things. Shows a description of the thing. 
-* **Trigger:** Owner presses the "+" button option from the things screen.
+* **Trigger:** Owner presses the "Add" button option from the things screen.
 * **Precondition:** Owner knows the name and description of thing. 
 * **Postcondition:** On success, thing is shown in list of things, along with it's description.
 * **Basic Flow:**
- 1. Owner chooses "+" button.
+ 1. Owner chooses "Add" button.
  2. System takes owner to a new screen, prompting for new thing title and description. 
  3. Owner enters title and description.
  4. System checks to see if all input fields are filled. 
