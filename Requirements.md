@@ -344,5 +344,20 @@ As an owner, I want to view a list of my things being borrowed, each thing with 
  1. Owner clicks the Being Borrowed button.
  2. System gathers a list of all things being borrowed by others.
  3. System gets the borrower name and description for all the things.
- 4. System displays a list of all things currently being borrowed along with the borrower username and description.
- 
+ 4. System displays a list of all things currently being borrowed along with the borrower username and description.   
+   
+US 07.01.01   
+   
+As an owner, I want to set a borrowed thing to be available when it is returned.    
+  
+* **Use Case Name:** SetReturnedToBorrow
+* **Participating Actors:** An Owner
+* **Goal:** When an object is 
+* **Trigger:** User clicks the Being Borrowed Button
+* **Precondition:** User must be signed in
+* **Postcondition:** List of things with description and borrower username displayed.
+* **Basic Flow:**
+ 1. Owner clicks the Being Borrowed button.
+ 2. System gathers a list of all things being borrowed by others.
+ 3. System gets the borrower name and description for all the things.
+ 4. System displays a list of all things currently being borrowed along with the borrower username and description.   
