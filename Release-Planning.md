@@ -23,7 +23,8 @@ To Do:
    4. update OOD document
    5.Test cases
    6. release plan
-   7. reuse statement   
+   7. reuse statement      
+   
 **Project part 5 due Monday, 4 April 2016, 4:00 PM**    
    1. Address feedback
    2. Finish a prototype
