@@ -103,13 +103,13 @@ As an owner or borrower, I want a thing to have a status of one of: available, b
 * **Precondition:** When the status has to switch to borrowed/bidding, the thing has to have been created already.
 * **Postcondition:** The status is being displayed.
 * **Basic Flow:**
- 1 - Owner/Borrower is viewing the view ViewThings.
- 2 - All the things in the view are showing the status.
- 3 - The Borrower clicks the thing they want to bid on. A new window pops up with the information of the thing.
- 4 - When the Borrower clicks the "Bid on thing" button, the status changes to "Bidding"
- 5 - When a bid is accepted, the status changes to "Borrowed".
+ 1 - Owner/Borrower is viewing the view ViewThings.   
+ 2 - All the things in the view are showing the status.   
+ 3 - The Borrower clicks the thing they want to bid on. A new window pops up with the information of the thing.   
+ 4 - When the Borrower clicks the "Bid on thing" button, the status changes to "Bidding"   
+ 5 - When a bid is accepted, the status changes to "Borrowed".   
 * **Exceptions:**
- 3 - If clicks cancel on the new window, then it returns back to the view ViewThings
+ 3 - If clicks cancel on the new window, then it returns back to the view ViewThings   
  
 ***
 ###  **_User Profile_**
@@ -123,14 +123,14 @@ As a user, I want a profile with a unique username and my contact information.
 * **Precondition:** User does not already have a profile.
 * **Postcondition:** User gets a new profile with a unique username with the users contact infomation
 * **Basic Flow:**
- 1 - User clicks "Sign In/Register"
- 2 - Then clicks "Register"
- 3 - User enters username and contact information.
- 5 - When they have selected a unique username we add them to a list of users.
- 6 - Back to main menu.
+ 1 - User clicks "Sign In/Register"   
+ 2 - Then clicks "Register"   
+ 3 - User enters username and contact information.   
+ 5 - When they have selected a unique username we add them to a list of users.   
+ 6 - Back to main menu.   
 * **Exceptions:**
- 2 - If they click cancel on the register, back to Sign In/Register screen
- 3 - If name taken we inform the user to use a different username.
+ 2 - If they click cancel on the register, back to Sign In/Register screen  
+ 3 - If name taken we inform the user to use a different username.   
 
 ***
 
@@ -143,15 +143,15 @@ As a user, I want to edit the contact information in my profile.
 * **Precondition:** User already has a profile.
 * **Postcondition:** User's contact infomation updated.
 * **Basic Flow:**
- 1 - User clicks "Sign In/Register"
- 2 - Then signs in with their information.
- 3 - User than clicks "My Profile" button.
- 4 - User clicks "Edit Profile"
- 5 - Edits the information that needs to be eddited.
- 6 - Clicks "confirm"
- 7 - Information gets updates and brings you back into the main menu.
+ 1 - User clicks "Sign In/Register"   
+ 2 - Then signs in with their information.   
+ 3 - User than clicks "My Profile" button.   
+ 4 - User clicks "Edit Profile"   
+ 5 - Edits the information that needs to be eddited.   
+ 6 - Clicks "confirm"   
+ 7 - Information gets updates and brings you back into the main menu.   
 * **Exception: **
- 5 - If they click cancel, then back to my profile without changed info.
+ 5 - If they click cancel, then back to my profile without changed info.   
 
 ***
 
@@ -164,9 +164,9 @@ As a user, I want to, when a username is presented for a thing, retrieve and sho
 * **Precondition:** A username is presented to the user.
 * **Postcondition:** You see all the information of the user.
 * **Basic Flow:**
- 1 - A username is presented to you.
- 2 - When you click on the username another window pops up with the other users contact information.
- 3 - When they click the "Done" button or go back then they will be brought back to the page where they clicked the username.
+ 1 - A username is presented to you.   
+ 2 - When you click on the username another window pops up with the other users contact information.   
+ 3 - When they click the "Done" button or go back then they will be brought back to the page where they clicked the username.   
 
 ***
 
