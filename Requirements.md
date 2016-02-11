@@ -176,11 +176,14 @@ As a borrower, I want to specify a set of keywords, and search for all things no
 * **Precondition:** The user must know the keywords that will be searched for.
 * **Postcondition:** On success a list, of all things that have matching keywords in the description will be created.
 * **Basic Flow:**
- 1. User clicks the Search button.
- 2. System brings up field to enter text.
- 3. User enters the keywords to be searched.
- 4. System searches through all not currently borrowed things.
- 5. System creates a list of not currently borrowed things with words in description that match keywords.
+ 1 - User clicks the Search button.
+ 2 - System brings up field to enter text.
+ 3 - User enters the keywords to be searched.
+ 4 - System searches through all not currently borrowed things.
+ 5 - System creates a list of not currently borrowed things with words in description that match keywords.
+* **Exceptions**
+ 4.1 - No Things matching search are found
+ 4.2 - Return to main screen
 
 ***
  
