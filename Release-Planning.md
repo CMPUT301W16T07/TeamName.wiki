@@ -14,7 +14,7 @@ To Do:
    2. Make a prototype   
       By Friday Feb, 26:
       * (I'm assuming we are all busy, I am. so not to much)
-      * UI started
+      * UI started   
       By Friday March, 4:
       * UI Completed
       * US 01.01.01
@@ -23,14 +23,14 @@ To Do:
       * US 01.04.01
       * US 01.05.01
       * US 02.01.01
-      * US 03.01.01
+      * US 03.01.01   
       By Monday, March 14:
       * US 05.01.01
       * US 05.02.01
       * US 05.04.01
       * US 05.05.01
       * US 05.06.01
-      * US 05.07.01
+      * US 05.07.01   
    3. Document prototype Done as you work
    4. update OOD document Between March 4 to March 14
    5. Test cases: Make tests week before work to be done
@@ -39,21 +39,21 @@ To Do:
    
 **Project part 5 due Monday, 4 April 2016, 4:00 PM**    
    1. Address feedback
-   2. Finish a prototype
+   2. Finish a prototype   
       By Friday March, 18:
       * US 05.03.01
       * US 04.01.01
       * US 04.02.01
       * US 03.02.01
-      * US 03.03.01
+      * US 03.03.01   
       By Friday March, 25:
       * US 06.01.01
       * US 06.02.01
       * US 08.01.01
-      * US 07.01.01
+      * US 07.01.01   
       By Friday April, 1:
       * Finish
-      * Win
+      * Win   
    3. Document prototype
    4. update OOD document
    5.Test cases
