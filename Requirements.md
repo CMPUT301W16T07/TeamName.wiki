@@ -150,7 +150,7 @@ As a user, I want to edit the contact information in my profile.
  5 - Edits the information that needs to be eddited.   
  6 - Clicks "confirm"   
  7 - Information gets updates and brings you back into the main menu.   
-* **Exception: **   
+* **Exception:**   
  5 - If they click cancel, then back to my profile without changed info.   
 
 ***
