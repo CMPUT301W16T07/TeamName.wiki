@@ -14,7 +14,7 @@ To Do:
    2. Make a prototype   
       By Friday Feb, 26:
       * (I'm assuming we are all busy, I am. so not to much)
-      * UI started 
+      * UI started         
       By Friday March, 4:
       * UI Completed
       * US 01.01.01
@@ -23,7 +23,7 @@ To Do:
       * US 01.04.01
       * US 01.05.01
       * US 02.01.01
-      * US 03.01.01  
+      * US 03.01.01        
       By Monday, March 14:
       * US 05.01.01
       * US 05.02.01
