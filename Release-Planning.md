@@ -15,7 +15,7 @@ To Do:
       By Friday Feb, 26:
       * (I'm assuming we are all busy, I am. so not to much)
       * UI started   
-      By Friday March, 4:
+     By Friday March, 4:
       * UI Completed
       * US 01.01.01
       * US 01.02.01
