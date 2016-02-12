@@ -1,6 +1,6 @@
-###  **_Things_**
+###  **_Sessions_**
 US 01.01.01  
-As an owner, I want to add a thing in my things, each denoted with a clear, suitable description.  
+As an owner, I want to add a session in my sessions, each denoted with a clear, suitable description.  
 
 * **Use Case Name:** AddSession
 * **Participating Actors:** Owner
@@ -96,20 +96,20 @@ As an owner, I want to delete a session in my sessions.
 
 US 02.01.01  
 As an owner or borrower, I want a thing to have a status of one of: available, bidded, or borrowed.   
-* **Use Case Name:** ViewStatusOfThing
+* **Use Case Name:** ViewStatusOfSession
 * **Participating Actors:** Owner, Borrower
 * **Goal:** Show the Owner/borrower the status of the object.
-* **Trigger:** When an Owner puts the thing up for bidding or when a Borrower bids on a thing or when a Borrower successfully borrows a thing.
+* **Trigger:** When an Owner puts the thing up for bidding or when a Borrower bids on a thing or when a Borrower successfully books a session.
 * **Precondition:** When the status has to switch to borrowed/bidding, the thing has to have been created already.
 * **Postcondition:** The status is being displayed.
 * **Basic Flow:**   
- 1 - Owner/Borrower is viewing the view ViewThings.   
- 2 - All the things in the view are showing the status.   
- 3 - The Borrower clicks the thing they want to bid on. A new window pops up with the information of the thing.   
- 4 - When the Borrower clicks the "Bid on thing" button, the status changes to "Bidding"   
- 5 - When a bid is accepted, the status changes to "Borrowed".   
+ 1 - Owner/Borrower is viewing the view ViewSessions.   
+ 2 - All the sessions in the view are showing the status.   
+ 3 - The Borrower clicks the session they want to bid on. A new window pops up with the information of the session.   
+ 4 - When the Borrower clicks the "Bid" button, the status changes to "Bidding"   
+ 5 - When a bid is accepted, the status changes to "Booked".   
 * **Exceptions:**   
- 3 - If clicks cancel on the new window, then it returns back to the view ViewThings   
+ 3 - If clicks cancel on the new window, then it returns back to the view ViewSessions   
  
 ***
 ###  **_User Profile_**
@@ -121,7 +121,7 @@ As a user, I want a profile with a unique username and my contact information.
 * **Goal:** Creates a unique username with the contact information.
 * **Trigger:** User clicks "Register" button.
 * **Precondition:** User does not already have a profile.
-* **Postcondition:** User gets a new profile with a unique username with the users contact infomation
+* **Postcondition:** User gets a new profile with a unique username with the users contact information
 * **Basic Flow:**   
  1 - User clicks "Sign In/Register"   
  2 - Then clicks "Register"   
