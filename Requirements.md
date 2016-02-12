@@ -228,6 +228,11 @@ As a borrower, I want to bid for an available thing, with a monetary rate (in do
  4. User presses the "Submit Bid" button.
  5. System returns to ViewSearchResults view, with an updated "pending" status for the thing that was just bid on.
  6. System sends push notification to owner of thing notifying them of new bid (see US 05.03.01).
+* **Exception: **  
+ 1. User bids on a an item at a monetary rate
+ 2. Owner excepts the bid
+ 3. User does not have or will not pay monetary amount
+ 4. Owner will set thing to available again and await a different bid
 
 ***
 
@@ -260,6 +265,10 @@ As an owner, I want to be notified of a bid.
 * **Basic Flow:**
  1. Some borrower places a bid on an available item owned by owner (see US 05.01.01).
  2. System sends push notification to owner informing them of new bid.
+* **Exception: **  
+ 1. One of the owners items receives a bid
+ 2. Owner had notifications turned off on their device
+ 3. No notification is able to be sent possible error
 
 ***
 
@@ -276,6 +285,10 @@ As an owner, I want to view a list of my things with bids.
 * **Basic Flow:**
  1. User clicks on the "Bids on My Things" button on the home screen.
  2. System takes user to a new screen showing their list of things with bids.
+* **Exception: **  
+ 1. User switches to activity to view list of things
+ 2. No things with bids currently available
+ 3. Displays empty list   
 
 ***
 
@@ -292,6 +305,10 @@ As an owner, I want to view the bids on one of my things.
 * **Basic Flow:**
  1. From the ViewThingsWithBids view, the user clicks on a specific thing.
  2. System takes user to a new screen showing all the bids placed on that thing.
+* **Exception: **  
+ 1. User opens activity to view bids on thing
+ 2. No bids currently on thin
+ 3. Displays an empty list of bids   
 
 ***
 
@@ -329,7 +346,7 @@ As an owner, I want to decline a bid on one of my things.
  2. System prompts user to confirm that they would like to decline the bid.
  3. The owner chooses "Confirm."
  4. System sets the status of the bid to declined.
- 5. System returns user to updated ViewOneThingWithBids view. If there are no longer any bids on this thing, the system returns user to updated ViewThingsWithBids view instead.
+ 5. System returns user to updated ViewOneThingWithBids view. If there are no longer any bids on this thing, the system returns user to updated ViewThingsWithBids view instead.   
 
 ***
 
@@ -349,7 +366,12 @@ As a borrower, I want to view a list of things I am borrowing, each thing with i
  1. Borrower clicks the Borrowing button.
  2. System gathers a list of all things being borrowed by the User.
  3. System gets the owner name and description for all the things.
- 4. System displays a list of all things currently being borrowed along with the owner username and description.
+ 4. System displays a list of all things currently being borrowed along with the owner username and description.   
+* **Exception: **  
+ 1. User presses button to view the items they are borrowing
+ 2. Device loses connectivity 
+ 3. Exception is thrown as no items can be fetched from server
+ 4. Returned to main activity
  
 ***
  
@@ -386,11 +408,15 @@ As an owner, I want to set a borrowed thing to be available when it is returned.
  1. Owner clicks borrowed item
  2. System prompts user to set status as available or remove thing from user profile
  3. System sets status of item to available
- 4. System returns to list of user things 
-      
+ 4. System returns to list of user things     
+* **Exception: **   
+ 1. The owner is prompted to set available or remove the thing
+ 2. The device crash/dies/loses connectivity
+ 3. The item is set back to returned status
+ 4. User must redo the process          
 ***   
    
-###  **_Offline_**
+###  **_Off-line_**
 US 08.01.01   
 As an owner, I want to define new things while offline, and push the additions once I get connectivity.   
    
@@ -405,4 +431,7 @@ As an owner, I want to define new things while offline, and push the additions o
  2. System prompts user to edit thing
  3. User edits the thing and saves edit
  4. System stores edit until connectivity is restored   
- 5. System pushes edit to on-line listing when connected  
+ 5. System pushes edit to on-line listing when connected 
+* **Exception: **   
+ 1. User deletes cache or where the new edit is saved    
+ 2  When app attempts to push to on-line services could cause  error   
