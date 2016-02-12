@@ -213,13 +213,13 @@ As a borrower, I want search results to show each thing not currently borrowed w
  
 US 05.01.01
 
-As a borrower, I want to bid for an available thing, with a monetary rate (in dollars per hour).
+As a student, I want to bid for an available session, with a monetary rate (in dollars per hour).
 
 * **Use Case Name:** BidForThing
-* **Participating Actors:** A Borrower
-* **Goal:** Enter a bid in dollars per hour on a specific, available thing. Have this bid be pending.
-* **Trigger:** User clicks the specific thing from a list of search results.
-* **Precondition:** The user must know the thing they wish to bid for. It must be listed in search results and available for bidding.
+* **Participating Actors:** A Student
+* **Goal:** Enter a bid in dollars per hour on a specific, available session. Have this bid be pending.
+* **Trigger:** User clicks the specific session from a list of search results.
+* **Precondition:** The student must know the session they wish to bid for. It must be listed in search results and available for bidding.
 * **Postcondition:** On success, the search results will be shown with updated descriptions and statuses.
 * **Basic Flow:**
  1. From the view of ViewSearchResults, the user clicks on the "Bid" button.
@@ -227,12 +227,12 @@ As a borrower, I want to bid for an available thing, with a monetary rate (in do
  3. User enters their bid amount.
  4. User presses the "Submit Bid" button.
  5. System returns to ViewSearchResults view, with an updated "pending" status for the thing that was just bid on.
- 6. System sends push notification to owner of thing notifying them of new bid (see US 05.03.01).
+ 6. System sends push notification to tutor of session notifying them of new bid (see US 05.03.01).
 * **Exception: **  
- 1. User bids on a an item at a monetary rate
- 2. Owner excepts the bid
- 3. User does not have or will not pay monetary amount
- 4. Owner will set thing to available again and await a different bid
+ 1. Student bids on a session at a monetary rate.
+ 2. Tutor accepts the bid.
+ 3. Student does not have or will not pay monetary amount
+ 4. Tutor will set thing to available again and await a different bid.
 
 ***
 
