@@ -95,7 +95,7 @@ As an owner, I want to delete a session in my sessions.
 ###  **_Status_**
 
 US 02.01.01  
-As an owner or borrower, I want a thing to have a status of one of: available, bidded, or borrowed.   
+As an owner or borrower, I want a thing to have a status of one of: available, bidded, or booked.   
 * **Use Case Name:** ViewStatusOfSession
 * **Participating Actors:** Owner, Borrower
 * **Goal:** Show the Owner/borrower the status of the object.
