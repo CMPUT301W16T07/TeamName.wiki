@@ -435,3 +435,7 @@ As an owner, I want to define new things while offline, and push the additions o
 * **Exception: **   
  1. User deletes cache or where the new edit is saved    
  2  When app attempts to push to on-line services could cause  error   
+
+***
+
+**Test cases for all these requirements can be found at [this link](TeamName/TutorTrader/app/src/androidTest/java/com/teamname/tutortrader/TutorTraderActivityTest.java)**
