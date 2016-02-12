@@ -1,1 +1,1 @@
-![](https://www.lucidchart.com/invitations/accept/567d20c2-d556-4676-9f73-36ed6153f159)
+https://www.lucidchart.com/invitations/accept/567d20c2-d556-4676-9f73-36ed6153f159
