@@ -6,7 +6,7 @@
 
 **Tutor**: _"a person employed to instruct another in some branch or branches of learning, especially a private instructor"_ (via [dictionary.com](http://dictionary.reference.com/browse/tutor)). When a user adds a tutor session on TutorTrader, they become the tutor for that session.
 
-**Student**: _a person formally engaged in learning, especially one enrolled in a school or college; pupil:"_ (via [dictionary.com](http://dictionary.reference.com/browse/student)). When a user bids on a session, they are bidding to become the student for that session.
+**Student**: _"a person formally engaged in learning, especially one enrolled in a school or college; pupil:"_ (via [dictionary.com](http://dictionary.reference.com/browse/student)). When a user bids on a session, they are bidding to become the student for that session.
 
 **Cache**: For offline functionality, our app will have a local cache of a user's sessions. When a user connects to the server, it will check whether this cache of sessions matches the sessions stored on the server. If they don't match, the local sessions will be pushed to the server.   
 
