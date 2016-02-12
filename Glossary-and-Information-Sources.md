@@ -4,3 +4,4 @@
 **thing**: thing definition.  
 
 # Informational References
+**LICENSE**: Apache License
