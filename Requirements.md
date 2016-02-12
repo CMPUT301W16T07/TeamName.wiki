@@ -213,10 +213,10 @@ As a borrower, I want search results to show each thing not currently borrowed w
  
 US 05.01.01
 
-As a student, I want to bid for an available session, with a monetary rate (in dollars per hour).
+As a borrower, I want to bid for an available session, with a monetary rate (in dollars per hour).
 
 * **Use Case Name:** BidForThing
-* **Participating Actors:** A Student
+* **Participating Actors:** A Borrower
 * **Goal:** Enter a bid in dollars per hour on a specific, available session. Have this bid be pending.
 * **Trigger:** User clicks the specific session from a list of search results.
 * **Precondition:** The student must know the session they wish to bid for. It must be listed in search results and available for bidding.
@@ -238,11 +238,11 @@ As a student, I want to bid for an available session, with a monetary rate (in d
 
 US 05.02.01
 
-As a borrower, I want to view a list of things I have bidded on that are pending, each thing with its description, owner username, and my bid.
+As a borrower, I want to view a list of sessions I have bidded on that are pending, each thing with its description, owner username, and my bid.
 
 * **Use Case Name:** ViewPendingBids
 * **Participating Actors:** A Borrower
-* **Goal:** Borrower sees a list of things they've bid on that are pending, along with information about each thing (owner and description) and the bid amount (in dollars per hour).
+* **Goal:** Borrower sees a list of sessions they've bid on that are pending, along with information about each session (owner and description) and the bid amount (in dollars per hour).
 * **Trigger:** User clicks the "My Bids" button from the home screen.
 * **Precondition:** None. The screen will be shown even if the user has no pending bids.
 * **Postcondition:** On success, the list of pending bids will be shown.
@@ -258,95 +258,95 @@ As an owner, I want to be notified of a bid.
 
 * **Use Case Name:** ReceiveBidNotification
 * **Participating Actors:** An Owner
-* **Goal:** Owner receives a push notification that one of their items has received a new bid.
-* **Trigger:** Some user bids on an available thing that is owned by owner.
-* **Precondition:** The owner must have at least one available thing that other users can bid on.
-* **Postcondition:** On success, the user's list of things with bids will be updated the next time they view it.
+* **Goal:** Owner receives a push notification that one of their sessions has received a new bid.
+* **Trigger:** Some user bids on an available session that is owned by owner.
+* **Precondition:** The owner must have at least one available session that other users can bid on.
+* **Postcondition:** On success, the user's list of sessions with bids will be updated the next time they view it.
 * **Basic Flow:**
- 1. Some borrower places a bid on an available item owned by owner (see US 05.01.01).
+ 1. Some borrower places a bid on an available session owned by owner (see US 05.01.01).
  2. System sends push notification to owner informing them of new bid.
 * **Exception: **  
- 1. One of the owners items receives a bid
- 2. Owner had notifications turned off on their device
- 3. No notification is able to be sent possible error
+ 1. One of the owner's sessions receives a bid.
+ 2. Owner had notifications turned off on their device.
+ 3. No notification is able to be sent possible error.
 
 ***
 
 US 05.04.01
 
-As an owner, I want to view a list of my things with bids.
+As an owner, I want to view a list of my sessions with bids.
 
-* **Use Case Name:** ViewThingsWithBids
+* **Use Case Name:** ViewSessionsWithBids
 * **Participating Actors:** An Owner
-* **Goal:** Owner sees a list of owned things with pending bids.
-* **Trigger:** Owner clicks on the "Bids on My Things" button on the home screen.
-* **Precondition:** None. The screen will be shown even if the user has no things with bids.
-* **Postcondition:** On success, the user's list of things with bids will be shown.
+* **Goal:** Owner sees a list of owned sessions with pending bids.
+* **Trigger:** Owner clicks on the "Bids on My Sessions" button on the home screen.
+* **Precondition:** None. The screen will be shown even if the user has no sessions with bids.
+* **Postcondition:** On success, the user's list of sessions with bids will be shown.
 * **Basic Flow:**
- 1. User clicks on the "Bids on My Things" button on the home screen.
- 2. System takes user to a new screen showing their list of things with bids.
+ 1. User clicks on the "Bids on My Sessions" button on the home screen.
+ 2. System takes user to a new screen showing their list of sessions with bids.
 * **Exception: **  
- 1. User switches to activity to view list of things
- 2. No things with bids currently available
- 3. Displays empty list   
+ 1. User switches to activity to view list of sessions.
+ 2. No sessions with bids currently available.
+ 3. Displays empty list. 
 
 ***
 
 US 05.05.01
 
-As an owner, I want to view the bids on one of my things.
+As an owner, I want to view the bids on one of my sessions.
 
-* **Use Case Name:** ViewOneThingWithBids
+* **Use Case Name:** ViewOneSessionWithBids
 * **Participating Actors:** An Owner
-* **Goal:** Owner sees a list of pending bids on one of their things with bids.
-* **Trigger:** Owner clicks on the specific thing from their list of things with bids.
-* **Precondition:** The owner knows the thing they want to view bids for, and this thing must be in their list of things with bids.
-* **Postcondition:** On success, the screen displays a list of bids placed on the thing.
+* **Goal:** Owner sees a list of pending bids on one of their sessions with bids.
+* **Trigger:** Owner clicks on the specific session from their list of sessions with bids.
+* **Precondition:** The owner knows the session they want to view bids for, and this session must be in their list of sessions with bids.
+* **Postcondition:** On success, the screen displays a list of bids placed on the session.
 * **Basic Flow:**
- 1. From the ViewThingsWithBids view, the user clicks on a specific thing.
- 2. System takes user to a new screen showing all the bids placed on that thing.
+ 1. From the ViewThingsWithBids view, the user clicks on a specific session.
+ 2. System takes user to a new screen showing all the bids placed on that session.
 * **Exception: **  
- 1. User opens activity to view bids on thing
- 2. No bids currently on thin
- 3. Displays an empty list of bids   
+ 1. User opens activity to view bids on session.
+ 2. No bids currently on session.
+ 3. Displays an empty list of bids.   
 
 ***
 
 US 05.06.01
 
-As an owner, I want to accept a bid on one of my things, setting its status to borrowed. (Any other bids are declined.)
+As an owner, I want to accept a bid on one of my sessions, setting its status to borrowed. (Any other bids are declined.)
 
-* **Use Case Name:** AcceptBidOnThing
+* **Use Case Name:** AcceptBidOnSession
 * **Participating Actors:** An Owner
-* **Goal:** Owner accepts a bid placed on one of their things, which sets its status to borrowed and automatically declines any other pending bids on that thing. The status of the bid that was accepted is set to accepted.
-* **Trigger:** Owner clicks on the "Accept Bid" button from their list of bids on some thing.
-* **Precondition:** The owner knows the bid they want to accept, and this bid must be in the list of bids for some thing.
-* **Postcondition:** On success, the thing has a status of borrowed, the accepted bid has a status of accepted, and all other bids on this thing have a status of declined.
+* **Goal:** Owner accepts a bid placed on one of their sessions, which sets its status to borrowed and automatically declines any other pending bids on that thing. The status of the bid that was accepted is set to accepted.
+* **Trigger:** Owner clicks on the "Accept Bid" button from their list of bids on some session.
+* **Precondition:** The owner knows the bid they want to accept, and this bid must be in the list of bids for some session.
+* **Postcondition:** On success, the session has a status of borrowed, the accepted bid has a status of accepted, and all other bids on this session have a status of declined.
 * **Basic Flow:**
  1. From the ViewOneThingWithBids view, the user clicks "Accept Bid" on a specific bid.
  2. System prompts user to confirm that they would like to accept the bid.
  3. The owner chooses "Confirm."
- 4. System sets thing's status to borrowed, and sets the status of all other bids on that thing to declined.
- 5. System returns user to updated ViewThingsWithBids view.
+ 4. System sets session's status to borrowed, and sets the status of all other bids on that session to declined.
+ 5. System returns user to updated ViewSessionsWithBids view.
 
 ***
 
 US 05.07.01
 
-As an owner, I want to decline a bid on one of my things.
+As an owner, I want to decline a bid on one of my sessions.
 
-* **Use Case Name:** DeclineBidOnThing
+* **Use Case Name:** DeclineBidOnSession
 * **Participating Actors:** An Owner
-* **Goal:** Owner declines a specific bid placed on one of their things, which sets its status to declined.
-* **Trigger:** Owner clicks on the "Decline Bid" button from their list of bids on some thing.
-* **Precondition:** The owner knows the bid they want to decline, and this bid must be in the list of bids for some thing.
+* **Goal:** Owner declines a specific bid placed on one of their sessions, which sets its status to declined.
+* **Trigger:** Owner clicks on the "Decline Bid" button from their list of bids on some session.
+* **Precondition:** The owner knows the bid they want to decline, and this bid must be in the list of bids for some session.
 * **Postcondition:** On success, the bid has a status of declined.
 * **Basic Flow:**
- 1. From the ViewOneThingWithBids view, the user clicks "Decline Bid" on a specific bid.
+ 1. From the ViewOneSessionWithBids view, the user clicks "Decline Bid" on a specific bid.
  2. System prompts user to confirm that they would like to decline the bid.
  3. The owner chooses "Confirm."
  4. System sets the status of the bid to declined.
- 5. System returns user to updated ViewOneThingWithBids view. If there are no longer any bids on this thing, the system returns user to updated ViewThingsWithBids view instead.   
+ 5. System returns user to updated ViewOneSessionWithBids view. If there are no longer any bids on this session, the system returns user to updated ViewSessionsWithBids view instead.   
 
 ***
 
