@@ -438,4 +438,4 @@ As an owner, I want to define new things while offline, and push the additions o
 
 ***
 
-**Test cases for all these requirements can be found at [this link](../../TeamName/TutorTrader/app/src/androidTest/java/com/teamname/androidTest/java/com/teamname/tutortrader/TutorTraderActivityTest.java).**
+**Test cases for all these requirements can be found at [this link](../TeamName/TutorTrader/app/src/androidTest/java/com/teamname/androidTest/java/com/teamname/tutortrader/TutorTraderActivityTest.java).**
