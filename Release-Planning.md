@@ -50,7 +50,7 @@ To Do:
       * US 06.01.01 (ViewBorrowing)
       * US 06.02.01 (ViewMyThingsBorrowed)
       * US 07.01.01 (SetReturnedToBorrow)
-      * US 08.01.01 (OfflineDefinitions)
+      * US 08.01.01 (OfflineDefinitions)   
       By Friday April, 1:
       * Finish
       * Win   
