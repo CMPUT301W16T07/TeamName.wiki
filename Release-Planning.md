@@ -48,7 +48,7 @@ To Do:
       * US 03.03.01 (ShowContactInformation)
       By Friday March, 25:
       * US 06.01.01 (ViewBorrowing)
-      * US 06.02.01 (ViewMyThingsBorrowed)
+      * US 06.02.01 (ViewMySessionsBorrowed)
       * US 07.01.01 (SetReturnedToBorrow)
       * US 08.01.01 (OfflineDefinitions)   
       By Friday April, 1:
