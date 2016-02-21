@@ -354,21 +354,21 @@ As an owner, I want to decline a bid on one of my sessions.
 
 US 06.01.01
 
-As a borrower, I want to view a list of things I am borrowing, each thing with its description and owner username.
+As a borrower, I want to view a list of sessions I am borrowing, each thing with its description and owner username.
 
 * **Use Case Name:** ViewBorrowing
 * **Participating Actors:** A Borrower.
 * **Goal:** Display a scroll-able list that shows owner username and description.
 * **Trigger:** User clicks the Borrowing Button
 * **Precondition:** User must be signed in
-* **Postcondition:** List of things with description and owner username displayed.
+* **Postcondition:** List of sessions with description and owner username displayed.
 * **Basic Flow:**
  1. Borrower clicks the Borrowing button.
- 2. System gathers a list of all things being borrowed by the User.
- 3. System gets the owner name and description for all the things.
- 4. System displays a list of all things currently being borrowed along with the owner username and description.   
+ 2. System gathers a list of all sessions being borrowed by the User.
+ 3. System gets the owner name and description for all the sessions.
+ 4. System displays a list of all sessions currently being borrowed along with the owner username and description.   
 * **Exception: **  
- 1. User presses button to view the items they are borrowing
+ 1. User presses button to view the sessions they are borrowing
  2. Device loses connectivity 
  3. Exception is thrown as no items can be fetched from server
  4. Returned to main activity
@@ -377,64 +377,64 @@ As a borrower, I want to view a list of things I am borrowing, each thing with i
  
 US 06.02.01
 
-As an owner, I want to view a list of my things being borrowed, each thing with its description and borrower username
+As an owner, I want to view a list of my sessions being borrowed, each sessions with its description and borrower username
 
-* **Use Case Name:** ViewMyThingsBorrowed
+* **Use Case Name:** ViewMySessionsBorrowed
 * **Participating Actors:** An Owner
 * **Goal:** Display a scroll-able list that shows borrower username and description.
 * **Trigger:** User clicks the Being Borrowed Button
 * **Precondition:** User must be signed in
-* **Postcondition:** List of things with description and borrower username displayed.
+* **Postcondition:** List of sessions with description and borrower username displayed.
 * **Basic Flow:**
  1. Owner clicks the Being Borrowed button.
- 2. System gathers a list of all things being borrowed by others.
- 3. System gets the borrower name and description for all the things.
- 4. System displays a list of all things currently being borrowed along with the borrower username and description.   
+ 2. System gathers a list of all sessions being borrowed by others.
+ 3. System gets the borrower name and description for all the sessions.
+ 4. System displays a list of all sessions currently being borrowed along with the borrower username and description.   
 
 ***   
    
 ###  **_Returning_**
 US 07.01.01   
    
-As an owner, I want to set a borrowed thing to be available when it is returned.    
+As an owner, I want to set a borrowed session to be available when it is returned.    
   
 * **Use Case Name:** SetReturnedToBorrow
 * **Participating Actors:** An Owner
 * **Goal:** When an object is returned gives option to set it to available status
-* **Trigger:** A thing is set to returned status
+* **Trigger:** A sessions is set to returned status
 * **Precondition:** User must be signed in and object must be in borrowed status
 * **Postcondition:** status is set to available
 * **Basic Flow:**
- 1. Owner clicks borrowed item
- 2. System prompts user to set status as available or remove thing from user profile
- 3. System sets status of item to available
- 4. System returns to list of user things     
+ 1. Owner clicks borrowed session
+ 2. System prompts user to set status as available or remove session from user profile
+ 3. System sets status of session to available
+ 4. System returns to list of user sessions     
 * **Exception: **   
- 1. The owner is prompted to set available or remove the thing
+ 1. The owner is prompted to set available or remove the session
  2. The device crash/dies/loses connectivity
- 3. The item is set back to returned status
+ 3. The session is set back to returned status
  4. User must redo the process          
 ***   
    
 ###  **_Off-line_**
 US 08.01.01   
-As an owner, I want to define new things while offline, and push the additions once I get connectivity.   
+As an owner, I want to define new sessions while offline, and push the additions once I get connectivity.   
    
 * **Use Case Name:** OfflineDefinitions
 * **Participating Actors:** An Owner
-* **Goal:** to edit objects while off line and then upload to changes when back on line
-* **Trigger:** User selects edit object
+* **Goal:** to edit sessions while off line and then upload to changes when back on line
+* **Trigger:** User selects edit session
 * **Precondition:** User must be not connected to on-line services
-* **Postcondition:** new edited thing is uploaded to listings
+* **Postcondition:** new edited session is uploaded to listings
 * **Basic Flow:**
- 1. Owner clicks owned item   
- 2. System prompts user to edit thing
+ 1. Owner clicks owned session   
+ 2. System prompts user to edit session
  3. User edits the thing and saves edit
  4. System stores edit until connectivity is restored   
  5. System pushes edit to on-line listing when connected 
 * **Exception: **   
  1. User deletes cache or where the new edit is saved    
- 2  When app attempts to push to on-line services could cause  error   
+ 2  When app attempts to push to on-line services could cause error   
 
 ***
 
