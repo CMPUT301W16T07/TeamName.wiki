@@ -17,20 +17,20 @@ To Do:
       * UI started         
       By Friday March, 4:
       * UI Completed
-      * US 01.01.01
-      * US 01.02.01
-      * US 01.03.01
-      * US 01.04.01
-      * US 01.05.01
-      * US 02.01.01
-      * US 03.01.01        
+      * US 01.01.01 (AddSession)
+      * US 01.02.01 (ViewSessions)
+      * US 01.03.01 (ViewOneSession)
+      * US 01.04.01 (EditOneSession)
+      * US 01.05.01 (DeleteOneSession)
+      * US 02.01.01 (ViewStatusOfSession)
+      * US 03.01.01 (CreateProfile)      
       By Monday, March 14:
-      * US 05.01.01
-      * US 05.02.01
-      * US 05.04.01
-      * US 05.05.01
-      * US 05.06.01
-      * US 05.07.01   
+      * US 05.01.01 (BidForThing)
+      * US 05.02.01 (ViewPendingBids)
+      * US 05.04.01 (ViewSessionsWithBids)
+      * US 05.05.01 (ViewOneSessionWithBids)
+      * US 05.06.01 (AcceptBidOnSession)
+      * US 05.07.01 (DeclineBidOnSession)  
    3. Document prototype Done as you work
    4. update OOD document Between March 4 to March 14
    5. Test cases: Make tests week before work to be done
@@ -41,16 +41,16 @@ To Do:
    1. Address feedback
    2. Finish a prototype   
       By Friday March, 18:
-      * US 05.03.01
-      * US 04.01.01
-      * US 04.02.01
-      * US 03.02.01
-      * US 03.03.01   
+      * US 05.03.01 (ReceiveBidNotification)
+      * US 04.01.01 (SearchNotBorrowedThings)
+      * US 04.02.01 (ViewSearchResults)
+      * US 03.02.01 (EditProfile)
+      * US 03.03.01 (ShowContactInformation)
       By Friday March, 25:
-      * US 06.01.01
-      * US 06.02.01
-      * US 08.01.01
-      * US 07.01.01   
+      * US 06.01.01 (ViewBorrowing)
+      * US 06.02.01 (ViewMyThingsBorrowed)
+      * US 07.01.01 (SetReturnedToBorrow)
+      * US 08.01.01 (OfflineDefinitions)
       By Friday April, 1:
       * Finish
       * Win   
@@ -60,5 +60,4 @@ To Do:
    6. release plan
    7. demo
    8. bonus video demo
-
 
