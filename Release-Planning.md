@@ -25,7 +25,7 @@ To Do:
       * US 02.01.01 (ViewStatusOfSession)
       * US 03.01.01 (CreateProfile)      
       By Monday, March 14:
-      * US 05.01.01 (BidForThing)
+      * US 05.01.01 (BidForSession)
       * US 05.02.01 (ViewPendingBids)
       * US 05.04.01 (ViewSessionsWithBids)
       * US 05.05.01 (ViewOneSessionWithBids)
