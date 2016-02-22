@@ -215,7 +215,7 @@ US 05.01.01
 
 As a borrower, I want to bid for an available session, with a monetary rate (in dollars per hour).
 
-* **Use Case Name:** BidForThing
+* **Use Case Name:** BidForSession
 * **Participating Actors:** A Borrower
 * **Goal:** Enter a bid in dollars per hour on a specific, available session. Have this bid be pending.
 * **Trigger:** User clicks the specific session from a list of search results.
