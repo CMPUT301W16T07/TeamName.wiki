@@ -19,4 +19,7 @@ Change the colours of UI
 Look at UML diagram    
 Use model/view/controller format   
   
-  
+Feb 23 2016
+Look up singleton for controllers
+Android observer pattern set models as observable to view updates
+Maybe combine all the controllers
