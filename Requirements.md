@@ -187,7 +187,7 @@ As a borrower, I want to specify a set of keywords, and search for all things no
  3 - User enters the keywords to be searched.   
  4 - System searches through all not currently borrowed things.   
  5 - System creates a list of not currently borrowed things with words in description that match keywords.   
-* **Exceptions**   
+* **Exceptions:**   
  4.1 - No Things matching search are found    
  4.2 - Return to main screen   
 
@@ -228,7 +228,7 @@ As a borrower, I want to bid for an available session, with a monetary rate (in 
  4. User presses the "Submit Bid" button.
  5. System returns to ViewSearchResults view, with an updated "pending" status for the thing that was just bid on.
  6. System sends push notification to tutor of session notifying them of new bid (see US 05.03.01).
-* **Exception: **  
+* **Exception:**  
  1. Student bids on a session at a monetary rate.
  2. Tutor accepts the bid.
  3. Student does not have or will not pay monetary amount
@@ -265,7 +265,7 @@ As an owner, I want to be notified of a bid.
 * **Basic Flow:**
  1. Some borrower places a bid on an available session owned by owner (see US 05.01.01).
  2. System sends push notification to owner informing them of new bid.
-* **Exception: **  
+* **Exception:**  
  1. One of the owner's sessions receives a bid.
  2. Owner had notifications turned off on their device.
  3. No notification is able to be sent possible error.
@@ -285,7 +285,7 @@ As an owner, I want to view a list of my sessions with bids.
 * **Basic Flow:**
  1. User clicks on the "Bids on My Sessions" button on the home screen.
  2. System takes user to a new screen showing their list of sessions with bids.
-* **Exception: **  
+* **Exception:**  
  1. User switches to activity to view list of sessions.
  2. No sessions with bids currently available.
  3. Displays empty list. 
@@ -305,7 +305,7 @@ As an owner, I want to view the bids on one of my sessions.
 * **Basic Flow:**
  1. From the ViewThingsWithBids view, the user clicks on a specific session.
  2. System takes user to a new screen showing all the bids placed on that session.
-* **Exception: **  
+* **Exception:**  
  1. User opens activity to view bids on session.
  2. No bids currently on session.
  3. Displays an empty list of bids.   
@@ -367,7 +367,7 @@ As a borrower, I want to view a list of sessions I am borrowing, each thing with
  2. System gathers a list of all sessions being borrowed by the User.
  3. System gets the owner name and description for all the sessions.
  4. System displays a list of all sessions currently being borrowed along with the owner username and description.   
-* **Exception: **  
+* **Exception:**  
  1. User presses button to view the sessions they are borrowing
  2. Device loses connectivity 
  3. Exception is thrown as no items can be fetched from server
@@ -409,7 +409,7 @@ As an owner, I want to set a borrowed session to be available when it is returne
  2. System prompts user to set status as available or remove session from user profile
  3. System sets status of session to available
  4. System returns to list of user sessions     
-* **Exception: **   
+* **Exception:**   
  1. The owner is prompted to set available or remove the session
  2. The device crash/dies/loses connectivity
  3. The session is set back to returned status
@@ -432,7 +432,7 @@ As an owner, I want to define new sessions while offline, and push the additions
  3. User edits the thing and saves edit
  4. System stores edit until connectivity is restored   
  5. System pushes edit to on-line listing when connected 
-* **Exception: **   
+* **Exception:**   
  1. User deletes cache or where the new edit is saved    
  2  When app attempts to push to on-line services could cause error   
 
