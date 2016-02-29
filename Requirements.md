@@ -476,6 +476,23 @@ As an owner, I want to delete any attached photograph for a Session of mine.
  4. User clicks save
  5. User clicks finish.
 
+***
+
+US 09.03.01   
+As an owner or borrower, I want to view any attached photograph for a thing.   
+
+* **Use Case Name:** ViewPhoto
+* **Participating Actors:** An Borrower
+* **Goal:** To display the photo associated with the session
+* **Trigger:** User selects one session to view
+* **Precondition:** Session must have a photo
+* **Postcondition:** Photo is displayed
+* **Basic Flow:**
+ 1. User clicks a session from the session list  
+ 2. System gets information for session
+ 3. System displays photo along with other information.
+
+
 
 
 
