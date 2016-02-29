@@ -492,6 +492,23 @@ As an owner or borrower, I want to view any attached photograph for a thing.
  2. System gets information for session
  3. System displays photo along with other information.
 
+***
+
+US 09.04.01   
+As a sys admin, I want each photograph to be under 65536 bytes in size  
+
+* **Use Case Name:** CompressPhoto
+* **Participating Actors:** System Admin, Owner
+* **Goal:** Ensure that each photo is less then 65536 bytes.
+* **Trigger:** Owner tries to upload photo.
+* **Precondition:** Owner has photo.
+* **Postcondition:** Photo is under 65536 bytes.
+* **Basic Flow:**
+ 1. User chooses to add a photo.
+ 2. System checks size of photo.
+ 3. System compresses photo to 65536 bytes or less.
+ 4. System continues with adding session process.
+
 
 
 
