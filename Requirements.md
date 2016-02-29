@@ -434,7 +434,53 @@ As an owner, I want to define new sessions while offline, and push the additions
  5. System pushes edit to on-line listing when connected 
 * **Exception:**   
  1. User deletes cache or where the new edit is saved    
- 2  When app attempts to push to on-line services could cause error   
+ 2  When app attempts to push to on-line services could cause error  
+
+***   
+   
+###  **_Photographs_**
+US 09.01.01   
+As an owner, I want to optionally attach a photograph to a thing of mine.   
+   
+* **Use Case Name:** AddPhotoOfSession
+* **Participating Actors:** An Owner
+* **Goal:** To optionally add a picture of the session location.
+* **Trigger:** User selects to add Photo while adding or editing a session.
+* **Precondition:** User must be signed in.
+* **Postcondition:** Photo is added to the description of the Session.
+* **Basic Flow:**
+ 1. User clicks add Session.   
+ 2. User clicks either "add existing photo" button or "take new photo" button.
+ 3. User selects or takes a picture.
+ 4. User finishes rest of editing session .
+ 5. User clicks finish.
+ 6. System adds photo to the description of the Session
+* **Exception:**   
+ 1. No Photo is selected  
+
+***
+
+US 09.02.01   
+As an owner, I want to delete any attached photograph for a Session of mine.     
+   
+* **Use Case Name:** DeletePhoto
+* **Participating Actors:** An Owner
+* **Goal:** To delete a photo from a Session
+* **Trigger:** User selects edit session and clicks delete photo
+* **Precondition:** User must be signed in. Sesssion with photo must already exist
+* **Postcondition:** Photo is deleted from session.
+* **Basic Flow:**
+ 1. User clicks edit session.  
+ 2. User clicks delete photo.
+ 3. System removes photo from Session.
+ 4. User clicks save
+ 5. User clicks finish.
+
+
+
+
+
+  
 
 ***
 
