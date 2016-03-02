@@ -509,9 +509,38 @@ As a sys admin, I want each photograph to be under 65536 bytes in size
  3. System compresses photo to 65536 bytes or less.
  4. System continues with adding session process.
 
+   
+###  **_Photographs_**
+   
+US 10.01.01 (added 2016-02-29)   
+As an owner, I want to specify a geo location on a map of where to receive a thing when I accept a bid on the thing.   
+   
+* **Use Case Name:** Receive_location   
+* **Participating Actors:** Owner   
+* **Goal:** Mark location on a map of where you are located when Owner accepts a bid.   
+* **Trigger:** Owner accepts a build   
+* **Precondition:** Owner has a thing and location   
+* **Postcondition:** location is marked on a map   
+* **Basic Flow:**   
+ 1. Owner accepts a bid on a thing   
+ 2. System changes thing status of thing   
+ 3. System displays map and prompts user to select location of where to receive bid    
+ 4. Owner selects location on map   
+ 5. System saves location for that thing    
+   
+US 10.02.01 (added 2016-02-29)    
+As a borrower, I want to view the geo location of where to receive a thing I will be borrowing.   
 
-
-
+* **Use Case Name:** View_Location  
+* **Participating Actors:** borrower   
+* **Goal:** View location on a map of where to get thing   
+* **Trigger:** borrower selects location on a borrowing object 
+* **Precondition:** borrower has a bid that was accepted by owner   
+* **Postcondition:** viewing map of location of thing.  
+* **Basic Flow:**   
+ 1. Borrower selects location of an item they bid on   
+ 2. System gets coordinates of the thing   
+ 3. System displays map with the coordinates from thing    
 
 
   
