@@ -8,4 +8,4 @@ https://www.lucidchart.com/invitations/accept/34a50d31-175d-4228-88ff-fe16f7b095
 
 # ***UML Class Diagram***
 https://www.lucidchart.com/documents/edit/17b55817-e415-48dd-a995-3379468cd99f
-![](https://www.lucidchart.com/publicSegments/view/46966e86-c032-44b8-b071-812ce6845c01/image.png)
+![](https://www.lucidchart.com/publicSegments/view/b975d479-e31a-4df8-9def-db5ae45048d9/image.png)
