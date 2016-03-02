@@ -510,7 +510,7 @@ As a sys admin, I want each photograph to be under 65536 bytes in size
  4. System continues with adding session process.
 
    
-###  **_Photographs_**
+###  **_Locations_**
    
 US 10.01.01 (added 2016-02-29)   
 As an owner, I want to specify a geo location on a map of where to receive a thing when I accept a bid on the thing.   
