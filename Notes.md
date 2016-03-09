@@ -39,3 +39,19 @@ Use Java doc style
 Make sure to comment classes   
 Update the diagrams and plans   
 
+Mar08 2016
+
+iali1     
+abrosda    
+malba   
+lthys
+tarnett (excused absence)
+
+Need to finish half or more of requirements for Project Part 4.
+Need to create MethodsController.
+Implement Singleton Pattern.
+Take a look at rubric.
+Make sure LucidChart stuff is saved in repo as images.
+Generate JavaDocs and push to GitHub.
+Criteria for comments: if we were to add another member to the group, they should understand what's going on (opening comments for every file, method files within reason, explaining hacky stuff, etc).
+Remember we can email TA.
