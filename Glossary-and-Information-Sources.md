@@ -11,9 +11,9 @@
 **Savefile**: For offline functionality, our app will have a local savefile of a user's sessions. When a user connects to the server, it will check whether this version of sessions matches the sessions stored on the server. If they don't match, the local sessions will be pushed to the server.   
       
 # References and Sources
-** We used Lucidchart to create our story board and mockup 
-** http://www.fmuweb.com/ciliana/eportfolio2/images/apple.jpg this is the background image we plan to use, I cropped mine a little
-** //http://stackoverflow.com/questions/7873480/android-one-onclick-method-for-multiple-buttons. This was used for the btnClickListener impelementation.
+We used Lucidchart to create our story board and mockup  
+** http://www.fmuweb.com/ciliana/eportfolio2/images/apple.jpg this is the background image we plan to use, I cropped mine a little  
+** http://stackoverflow.com/questions/7873480/android-one-onclick-method-for-multiple-buttons. This was used for the btnClickListener impelementation.  
    
 # Informational References
 **LICENSE**: Apache License (see LICENSE.md)
