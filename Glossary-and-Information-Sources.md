@@ -12,7 +12,7 @@
       
 # References and Sources
 We used Lucidchart to create our story board and mockup  
-[this is the background image we plan to use, I cropped mine a little  ](http://www.fmuweb.com/ciliana/eportfolio2/images/apple.jpg)  
+[This is the background image we plan to use, I cropped mine a little  ](http://www.fmuweb.com/ciliana/eportfolio2/images/apple.jpg)  
 [This was used for the btnClickListener impelementation.](http://stackoverflow.com/questions/7873480/android-one-onclick-method-for-multiple-buttons)  
    
 # Informational References
