@@ -13,7 +13,8 @@
 # References and Sources
 We used Lucidchart to create our story board and mockup  
 [This is the background image we plan to use, I cropped mine a little  ](http://www.fmuweb.com/ciliana/eportfolio2/images/apple.jpg)  
-[This was used for the btnClickListener impelementation.](http://stackoverflow.com/questions/7873480/android-one-onclick-method-for-multiple-buttons)  
+[This was used for the btnClickListener impelementation.](http://stackoverflow.com/questions/7873480/android-one-onclick-method-for-multiple-buttons)     
+[This was used for converting a string to a float.] (http://stackoverflow.com/questions/4229710/string-from-edittext-to-float)   
    
 # Informational References
 **LICENSE**: Apache License (see LICENSE.md)
