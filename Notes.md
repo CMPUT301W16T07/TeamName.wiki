@@ -54,4 +54,17 @@ Take a look at rubric.
 Make sure LucidChart stuff is saved in repo as images.
 Generate JavaDocs and push to GitHub.
 Criteria for comments: if we were to add another member to the group, they should understand what's going on (opening comments for every file, method files within reason, explaining hacky stuff, etc).
-Remember we can email TA.
+Remember we can email TA.   
+
+March 15 2016
+All present
+Discussed what we are working on
+Didn't do bid accept decline/view
+Imran Photos
+Matt bids
+Taylor update lists
+Alex searching
+Landon Finish profile
+can do activity things
+Come up with a few wow factors
+Ask about elastic search
