@@ -29,8 +29,6 @@ To Do:
       * US 05.02.01 (ViewPendingBids)
       * US 05.04.01 (ViewSessionsWithBids)
       * US 05.05.01 (ViewOneSessionWithBids)
-      * US 05.06.01 (AcceptBidOnSession)
-      * US 05.07.01 (DeclineBidOnSession)  
    3. Document prototype Done as you work
    4. update OOD document Between March 4 to March 14
    5. Test cases: Make tests week before work to be done
@@ -41,6 +39,8 @@ To Do:
    1. Address feedback
    2. Finish a prototype   
       By Friday March, 18:
+      * US 05.06.01 (AcceptBidOnSession)
+      * US 05.07.01 (DeclineBidOnSession)  
       * US 05.03.01 (ReceiveBidNotification)
       * US 04.01.01 (SearchNotBorrowedThings)
       * US 04.02.01 (ViewSearchResults)
