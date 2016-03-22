@@ -1,1 +1,2 @@
 Things we changed:   
+1. Got rid of all the redundant button casts, this needs to be fixed because its just adding extra complexity to our code for no reason, it also does not change anything if we do not have it.
