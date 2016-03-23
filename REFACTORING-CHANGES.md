@@ -7,4 +7,4 @@ Things we changed:
 
  4. Removed unused imports to get rid of the unnecessary complexity. Program works fine after removing them.
 
-5. Changed String comparisons using == to .equals(). Better and cleaner code that is more portable
+ 5. Changed String comparisons using == to .equals(). Better and cleaner code that is more portable
