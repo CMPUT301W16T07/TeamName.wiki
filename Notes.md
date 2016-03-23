@@ -68,9 +68,9 @@ Landon Finish profile
 can do activity things
 Come up with a few wow factors
 Ask about elastic search
-
-March 22 2016
-All present
-Think about offline def
-Update documentation
-Add something to show which of your bids are accepted
+   
+March 22 2016   
+All present   
+Think about offline def   
+Update documentation   
+Add something to show which of your bids are accepted   
