@@ -52,6 +52,13 @@ To Do:
       * US 07.01.01 (SetReturnedToBorrow)
       * US 08.01.01 (OfflineDefinitions)   
       By Friday April, 1:
+      * US 09.01.01 (AttachPhotograph)   
+      * US 09.02.01 (DeletePhoto)   
+      * US 09.03.01 (ViewPhoto)
+      * US 09.04.01 (CompressPhoto)
+      * US 10.01.01 (ReceiveLocation)
+      * US 10.02.01 (ViewLocation)
+      * OptionalRequirement (Ratings)
       * Finish
       * Win   
    3. Document prototype
