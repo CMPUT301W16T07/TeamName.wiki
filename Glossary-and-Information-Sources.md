@@ -16,7 +16,8 @@ We used Lucidchart to create our story board and mockup
 [This was used for the btnClickListener impelementation.](http://stackoverflow.com/questions/7873480/android-one-onclick-method-for-multiple-buttons)     
 [This was used for converting a string to a float.] (http://stackoverflow.com/questions/4229710/string-from-edittext-to-float)   
 [This is our icon for the notification.] (http://internationalspaceolympiad.com/wp-content/uploads/2015/10/ISO-Tutor.jpg)   
-[Used this to help with notifications.] (http://developer.android.com/guide/topics/ui/notifiers/notifications.html)
+[Used this to help with notifications.] (http://developer.android.com/guide/topics/ui/notifiers/notifications.html)   
+[This was for another background] (http://www.cism.org/wp-content/uploads/2014/04/chalkboard.jpg)   
    
 # Informational References
 **LICENSE**: Apache License (see LICENSE.md)
