@@ -444,19 +444,19 @@ As an owner, I want to optionally attach a photograph to a thing of mine.
    
 * **Use Case Name:** AddPhotoOfSession
 * **Participating Actors:** An Owner
-* **Goal:** To optionally add a picture of the session location.
-* **Trigger:** User selects to add Photo while adding or editing a session.
+* **Goal:** To optionally add a picture to a session.
+* **Trigger:** User captures a photo while adding or editing a session.
 * **Precondition:** User must be signed in.
-* **Postcondition:** Photo is added to the description of the Session.
+* **Postcondition:** Photo is added to the Session.
 * **Basic Flow:**
- 1. User clicks add Session.   
- 2. User clicks either "add existing photo" button or "take new photo" button.
- 3. User selects or takes a picture.
- 4. User finishes rest of editing session .
- 5. User clicks finish.
- 6. System adds photo to the description of the Session
+ 1 - User clicks Add New Session (under MySessions) or Edit (under ViewOneSession).      
+ 2 - User clicks "Take New Photo" button.
+ 3 - User takes a picture.
+ 4 - User finishes editing the rest of the session.
+ 5 - User clicks Save.
+ 6 - System adds photo to the Session.
 * **Exception:**   
- 1. No Photo is selected  
+ 3 - There is no camera 
 
 ***
 
@@ -466,15 +466,14 @@ As an owner, I want to delete any attached photograph for a Session of mine.
 * **Use Case Name:** DeletePhoto
 * **Participating Actors:** An Owner
 * **Goal:** To delete a photo from a Session
-* **Trigger:** User selects edit session and clicks delete photo
-* **Precondition:** User must be signed in. Sesssion with photo must already exist
+* **Trigger:** User selects Edit and chooses Delete Photo
+* **Precondition:** User must be signed in. Session with photo must already exist.
 * **Postcondition:** Photo is deleted from session.
 * **Basic Flow:**
- 1. User clicks edit session.  
- 2. User clicks delete photo.
- 3. System removes photo from Session.
- 4. User clicks save
- 5. User clicks finish.
+ 1 - User clicks Edit under ViewOneSession.  
+ 2 - User clicks Delete Photo.
+ 3 - System removes photo from Session.
+ 4 - User clicks Save
 
 ***
 
@@ -488,9 +487,11 @@ As an owner or borrower, I want to view any attached photograph for a thing.
 * **Precondition:** Session must have a photo
 * **Postcondition:** Photo is displayed
 * **Basic Flow:**
- 1. User clicks a session from the session list  
- 2. System gets information for session
- 3. System displays photo along with other information.
+ 1 - User clicks a session from the Available Sessions list.      
+ 2 - System shows session with details shown
+ 3 - User clicks on View Image
+* **Exception:**   
+ 3 - There is no image attached to the given session   
 
 ***
 
@@ -522,11 +523,11 @@ As an owner, I want to specify a geo location on a map of where to receive a thi
 * **Precondition:** Owner has a thing and location   
 * **Postcondition:** location is marked on a map   
 * **Basic Flow:**   
- 1. Owner accepts a bid on a thing   
- 2. System changes thing status of thing   
- 3. System displays map and prompts user to select location of where to receive bid    
- 4. Owner selects location on map   
- 5. System saves location for that thing    
+ 1 - Owner accepts a bid on a thing   
+ 2 - System changes thing status of thing   
+ 3 - System displays map and prompts user to select location of where to receive bid    
+ 4 - Owner selects location on map   
+ 5 - System saves location for that thing    
    
 US 10.02.01 (added 2016-02-29)    
 As a borrower, I want to view the geo location of where to receive a thing I will be borrowing.   
@@ -538,9 +539,9 @@ As a borrower, I want to view the geo location of where to receive a thing I wil
 * **Precondition:** borrower has a bid that was accepted by owner   
 * **Postcondition:** viewing map of location of thing.  
 * **Basic Flow:**   
- 1. Borrower selects location of an item they bid on   
- 2. System gets coordinates of the thing   
- 3. System displays map with the coordinates from thing    
+ 1 - Borrower selects location of an item they bid on   
+ 2 - System gets coordinates of the thing   
+ 3 - System displays map with the coordinates from thing    
 
 
   
