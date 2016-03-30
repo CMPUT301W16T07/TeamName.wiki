@@ -5,16 +5,16 @@ As an owner, I want to add a session in my sessions, each denoted with a clear, 
 * **Use Case Name:** AddSession
 * **Participating Actors:** Owner
 * **Goal:** Add a new session to the list of previously existing sessions. Shows a description of the session. 
-* **Trigger:** Owner presses the "Add" button option from the things screen.
+* **Trigger:** Owner presses the "Add New Session" button option from the things screen.
 * **Precondition:** Owner knows the name and description of session. 
 * **Postcondition:** On success, session is shown in list of sessions, along with it's description.
 * **Basic Flow:**  
- 1 - Owner chooses "Add" button.  
+ 1 - Owner chooses "Add New Session" button.  
  2 - System takes owner to a new screen, prompting for new session title and description.   
  3 - Owner enters title and description.  
  4 - System checks to see if all input fields are filled.   
  5 - Owner then chooses to submit new session.  
- 6 - System saves session object to the list of existing sessions held by this owner and uploads to database.    
+ 6 - System saves session object to the list of existing sessions held by this owner and uploads to elastic search.        
  7 - System returns to screen containing list of sessions, with new session shown.   
 * **Exceptions:**  
  4 - If input fields are not completely filled in then return to step 2 and don't allow user to save.   
@@ -27,12 +27,12 @@ As an owner, I want to view a list of all my sessions, and their descriptions an
 * **Use Case Name:** ViewSessions
 * **Participating Actors:** Owner
 * **Goal:** Owner sees a list of their posted sessions, along with their description and bidding status. 
-* **Trigger:** Owner presses "Sessions" button from the home screen.
+* **Trigger:** Owner presses "My Sessions" button from the top menu tabs.
 * **Precondition:** None, even if there aren't any owned sessions, the following screen will be shown.  
 * **Postcondition:** On success, a screen displaying all the owners sessions, along with their description and status are shown.
 * **Basic Flow:**   
- 1 - Owner chooses "Sessions" button from home screen.   
- 2 - System takes owner to a new screen, displaying list of sessions owned by the owner.   
+ 1 - Owner chooses "My Sessions" button from home screen.   
+ 2 - System takes owner to a new screen, displaying list of sessions posted by the owner.   
 * **Exceptions:**  
  2 - If there aren't any sessions to show, the list will be empty. 
 
@@ -43,11 +43,11 @@ As an owner, I want to view one of my sessions, its description and status.
 * **Use Case Name:** ViewOneSession
 * **Participating Actors:** Owner
 * **Goal:** Owner sees a specific tutor session post, along with its description and status. 
-* **Trigger:** Owner presses on the specific session from the list of all sessions.
+* **Trigger:** Owner presses on the specific session from the list of My Sessions.    
 * **Precondition:** The owner knows the name of the session they would like to see.   
 * **Postcondition:** On success, a screen displays the session along with it's description and status.
 * **Basic Flow:**   
- 1 - From the Sessions view, the user clicks on a specific session item in the list.    
+ 1 - From the My Sessions view, the user clicks on a specific session item in the list.    
  2 - System takes owner to a new screen displaying the session post along with it's description and status.   
 
 ***
@@ -61,11 +61,11 @@ As an owner, I want to edit a session in my list of sessions.
 * **Precondition:** The owner was in the screen associated with ViewOneSession and knows which fields to edit. The session must exist already. 
 * **Postcondition:** On success, the edited information is shown accurately in the list of sessions.
 * **Basic Flow:**     
- 1 - From the view of ViewSessions, the user clicks on a the "Edit" button.   
+ 1 - From the view of ViewOneSession, the user clicks on a the "Edit" button.   
  2 - System takes owner to a new screen displaying the session along with it's description and status in editable fields.    
- 3 - The owner makes the changes and chooses "Done" when satisfied with the changes.
+ 3 - The owner makes the changes and chooses "Save" when satisfied with the changes.
  4 - System saves the edited session and uploads the change to database.     
- 5 - System returns to the ViewSession view, with proper changed information.     
+ 5 - System returns to the ViewOneSession view, with proper changed information.     
 * **Exceptions:**     
  3 - If input fields are not completely filled in then return to step 2 and don't allow user to save.
  4 - If app cannot connect to server then the session is saved locally and will upload when app connects next.
@@ -83,9 +83,9 @@ As an owner, I want to delete a session in my sessions.
 * **Basic Flow:**   
  1 - From the view of ViewOneSession, the user clicks on the "Delete" button.   
  2 - System prompts user to confirm that they would like to delete the session.   
- 3 - The owner choose's "confirm".   
+ 3 - The owner choose's "Confirm".   
  4 - System removes the session from file, and removes session from database. 
- 5 - System returns to the SessionListView, and the deleted session will no longer be in the list.    
+ 5 - System returns to the My Sessions, and the deleted session will no longer be in the list.    
 * **Exceptions:**     
  3 - If user clicks "Cancel" then prompt closes and returns to the ViewOneSession view.   
  4 - If app cannot connect to server then the file with deleted session is saved locally and will upload changes when the app connects next.
