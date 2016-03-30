@@ -18,6 +18,7 @@ We used Lucidchart to create our story board and mockup
 [This is our icon for the notification.] (http://internationalspaceolympiad.com/wp-content/uploads/2015/10/ISO-Tutor.jpg)   
 [Used this to help with notifications.] (http://developer.android.com/guide/topics/ui/notifiers/notifications.html)   
 [This was for another background] (http://www.cism.org/wp-content/uploads/2014/04/chalkboard.jpg)   
+[Used to do the clicks in our testing] (https://blog.denevell.org/android-instrumentation-click-list.html)   
    
 # Informational References
 **LICENSE**: Apache License (see LICENSE.md)
