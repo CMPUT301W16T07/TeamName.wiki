@@ -64,7 +64,7 @@ As an owner, I want to edit a session in my list of sessions.
  1 - From the view of ViewOneSession, the user clicks on a the "Edit" button.   
  2 - System takes owner to a new screen displaying the session along with it's description and status in editable fields.    
  3 - The owner makes the changes and chooses "Save" when satisfied with the changes.
- 4 - System saves the edited session and uploads the change to database.     
+ 4 - System saves the edited session and uploads the change to elastic search.     
  5 - System returns to the ViewOneSession view, with proper changed information.     
 * **Exceptions:**     
  3 - If input fields are not completely filled in then return to step 2 and don't allow user to save.
@@ -84,7 +84,7 @@ As an owner, I want to delete a session in my sessions.
  1 - From the view of ViewOneSession, the user clicks on the "Delete" button.   
  2 - System prompts user to confirm that they would like to delete the session.   
  3 - The owner choose's "Confirm".   
- 4 - System removes the session from file, and removes session from database. 
+ 4 - System removes the session from file, and removes session from elastic search. 
  5 - System returns to the My Sessions, and the deleted session will no longer be in the list.    
 * **Exceptions:**     
  3 - If user clicks "Cancel" then prompt closes and returns to the ViewOneSession view.   
