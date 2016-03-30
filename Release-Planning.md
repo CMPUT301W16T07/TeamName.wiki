@@ -58,7 +58,7 @@ To Do:
       * US 09.04.01 (CompressPhoto)
       * US 10.01.01 (ReceiveLocation)
       * US 10.02.01 (ViewLocation)
-      * OptionalRequirement (Ratings)
+      * WOWFACTOR (Ratings)
       * Finish
       * Win   
    3. Document prototype
