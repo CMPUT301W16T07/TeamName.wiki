@@ -30,6 +30,8 @@ We used Lucidchart to create our story board and mockup
 [Used to help with clicking items in list view](http://stackoverflow.com/questions/2468100/android-listview-click-howto)   
 [Used for creation of dialog prompts](http://stackoverflow.com/questions/5116027/how-to-create-a-prompt-dialogue 02-10-2016)
 
+# Video   
+[Our Demo Video!!! Also in our Design and Storyboard folder!](https://youtu.be/PicTe_0A1Gg)
    
 # Informational References
 **LICENSE**: Apache License (see LICENSE.md)
