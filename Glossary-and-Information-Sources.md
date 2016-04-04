@@ -20,6 +20,14 @@ We used Lucidchart to create our story board and mockup
 [This was for another background] (http://www.cism.org/wp-content/uploads/2014/04/chalkboard.jpg)   
 [Used to do the clicks in our testing] (https://blog.denevell.org/android-instrumentation-click-list.html)   
 [Testing package because android testing hurt me] (https://github.com/RobotiumTech/robotium)
+[This was used for passing intents between activities](http://stackoverflow.com/questions/2091465/how-do-i-pass-data-between-activities-on-android)   
+[Custom list view is based off this](http://hmkcode.com/android-custom-listview-items-row/)   
+[String to float conversion based off this](http://stackoverflow.com/questions/4229710/string-from-edittext-to-float)   
+[Remove Session on Elastic search](https://github.com/CMPUT301W16T06/TechNoLogic/blob/master/src/app/src/main/java/ca/ualberta/cs/technologic/ElasticSearchComputer.java
+)   
+[Center on Location on maps](http://stackoverflow.com/questions/18425141/android-google-maps-api-v2-zoom-to-current-location)   
+[Check Connectivity test](http://stackoverflow.com/questions/5474089/how-to-check-currently-internet-connection-is-available-or-not-in-android)   
+
    
 # Informational References
 **LICENSE**: Apache License (see LICENSE.md)
