@@ -26,7 +26,7 @@ We used Lucidchart to create our story board and mockup
 )   
 [Center on Location on maps](http://stackoverflow.com/questions/18425141/android-google-maps-api-v2-zoom-to-current-location)   
 [Check Connectivity test](http://stackoverflow.com/questions/5474089/how-to-check-currently-internet-connection-is-available-or-not-in-android)   
-[Load/save Gson from a local file](https://google-gson.googlecode.com/svn/trunk/gson/docs/javadocs/com/google/gson/Gson.html 01-2016-19)   
+[Load/save Gson from a local file](https://google-gson.googlecode.com/svn/trunk/gson/docs/javadocs/com/google/gson/Gson.html)   
 [Used to help with clicking items in list view](http://stackoverflow.com/questions/2468100/android-listview-click-howto)   
 [Used for creation of dialog prompts](http://stackoverflow.com/questions/5116027/how-to-create-a-prompt-dialogue 02-10-2016)
 
