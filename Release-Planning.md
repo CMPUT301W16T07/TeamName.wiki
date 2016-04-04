@@ -67,4 +67,16 @@ To Do:
    6. release plan
    7. demo
    8. bonus video demo
+   
+   
+**Project Future After 4 April 2016, 4:00 PM**    
+  1. Optimize code for speed   
+  2. Listen to user feed back for improvements   
+  3. Add Profile pictures    
+  4. Improve UI    
+  5. Subscription model of app to make monetary gains   
+  6. Add time frames/calendars for sessions   
+  7. Update OOD and documentation
+
+
 
